@@ -32,7 +32,7 @@
 				}
 			});
 			const zip = await crearZip(exp.filas, indice);
-			const base = nombreSeguro(exp.nombreProducto, 40) || 'expediente';
+			const base = nombreSeguro(exp.nombreProducto, 40) || 'INVIMA';
 			descargar(zip, `Expediente_${base}_${hoyISO()}.zip`);
 		} catch (e) {
 			error = e instanceof Error ? e.message : String(e);
