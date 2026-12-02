@@ -25,6 +25,7 @@
     "esbuild@0.28.2": true
   },
   "dependencies": {
+    "docx": "^9.16.2",
     "jszip": "^3.10.2",
     "pdf-lib": "^1.17.1"
   }

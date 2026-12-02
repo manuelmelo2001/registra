@@ -5,6 +5,7 @@ Organizador de expedientes de registro sanitario INVIMA (dispositivos médicos y
 - Stack: SvelteKit 2 + Svelte 5 con `adapter-static`, JSZip y pdf-lib. Interfaz bilingüe (inglés por defecto) en `src/lib/i18n.svelte.ts`.
 - Los requisitos son datos: `src/lib/catalogo/requisitos.json`. Cada uno cita su artículo del Dec. 4725/2005 o el documento del INVIMA del que sale, y sus alternativas aceptadas en la práctica. Toda condición nueva lleva su prueba en `motor.test.ts`.
 - `docs/REVISION-REQUISITOS.md` (solo local, en .gitignore): decisiones regulatorias pendientes de validar por el dueño. No publicar: menciona criterios de un empleador anterior.
+- Modelos por requisito (plantillas en Word y guías de documentos oficiales): `src/lib/catalogo/modelos.json`. Las guías nunca imitan documentos oficiales.
 - La versión anterior con servidor (Supabase, Drive, Gmail, trabajador) quedó en la rama local `registra-servidor`. Su historial tiene datos de contacto: nunca subir `main`, `registra-servidor` ni `organizador-estatico` a GitHub; el repositorio público usa la rama `publico`, con historial propio.
 - Comandos (en PowerShell usar `npm.cmd` si la política de scripts bloquea `npm`):
   - `npm test`: pruebas;

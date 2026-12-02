@@ -4,6 +4,7 @@
 	import { idioma, t, tAviso } from '$lib/i18n.svelte';
 	import Alternativas from './Alternativas.svelte';
 	import Resumen from './Resumen.svelte';
+	import VistaModelo from './VistaModelo.svelte';
 
 	const lang = $derived(idioma.actual);
 	const s = $derived(exp.seleccion);
@@ -70,6 +71,7 @@
 							</div>
 						</div>
 						<p class="que">{r.que_es[lang]}</p>
+						<div class="modelo-fila"><VistaModelo requisito={r} /></div>
 						{#if r.alternativas?.length}
 							<div class="alt"><Alternativas lista={r.alternativas} /></div>
 						{/if}
@@ -182,7 +184,8 @@
 		color: var(--ink-soft);
 		font-size: 0.93rem;
 	}
-	.alt {
+	.alt,
+	.modelo-fila {
 		margin: 10px 0 0 40px;
 	}
 	.errores {
@@ -220,6 +223,7 @@
 	}
 	@media (max-width: 560px) {
 		.que,
+		.modelo-fila,
 		.alt,
 		.errores,
 		.pie-req {

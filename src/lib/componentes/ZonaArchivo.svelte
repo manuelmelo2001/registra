@@ -4,6 +4,7 @@
 	import type { FilaExpediente } from '$lib/exportar';
 	import { idioma, t } from '$lib/i18n.svelte';
 	import Alternativas from './Alternativas.svelte';
+	import VistaModelo from './VistaModelo.svelte';
 
 	let { fila }: { fila: FilaExpediente } = $props();
 
@@ -76,6 +77,7 @@
 					<span class="chip">{t('p3.opcional')}</span>
 				{/if}
 				<button type="button" class="btn-link detalle" aria-expanded={abierto} onclick={() => (abierto = !abierto)}>{t('p3.ver_detalle')}</button>
+				<VistaModelo requisito={r} />
 			</div>
 		</div>
 	</div>
@@ -181,6 +183,7 @@
 		gap: 10px;
 		align-items: center;
 		margin-top: 4px;
+		flex-wrap: wrap;
 	}
 	.detalle {
 		font-size: 0.8rem;

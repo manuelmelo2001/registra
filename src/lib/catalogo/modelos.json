@@ -1,0 +1,659 @@
+{
+	"version": 1,
+	"nota": "Modelos por requisito. 'plantilla' = documento que redacta el importador, titular o fabricante (se descarga en Word con los campos entre corchetes). 'guia' = documento que emite una autoridad o un laboratorio: no se ofrece plantilla para no imitar documentos oficiales; se muestra un esquema de lo que debe contener y se descarga una lista de verificación. 'igual_a' reutiliza otro modelo. Los modelos no traen datos técnicos: los valores de estudios deben venir de pruebas reales del fabricante.",
+	"modelos": {
+		"formulario": {
+			"tipo": "guia",
+			"emisor": "invima",
+			"enlace": "https://www.invima.gov.co",
+			"zonas": [
+				{ "n": { "es": "Formato vigente del INVIMA", "en": "Current INVIMA form" }, "d": { "es": "Descárgalo de la página del INVIMA (formato único de dispositivos médicos o de modificaciones). Se entrega en Excel copiable.", "en": "Download it from INVIMA’s website (single form for medical devices or for changes). Submit it as an editable Excel file." } },
+				{ "n": { "es": "Datos del titular, fabricante e importador", "en": "Holder, manufacturer and importer details" }, "d": { "es": "Nombres y direcciones idénticos a los de la Cámara de Comercio y el CVL.", "en": "Names and addresses identical to the chamber of commerce certificate and the free-sale certificate." } },
+				{ "n": { "es": "Producto, clase, vida útil e indicaciones", "en": "Product, class, shelf life and indications" }, "d": { "es": "Nombre genérico o marca, presentación comercial, clase de riesgo, código GMDN o equivalente, advertencias.", "en": "Generic name or brand, commercial presentation, risk class, GMDN or equivalent code, warnings." } },
+				{ "n": { "es": "Referencias", "en": "References" }, "d": { "es": "Familias, códigos o modelos exactamente como aparecen en el CVL.", "en": "Families, codes or models exactly as on the free-sale certificate." } },
+				{ "n": { "es": "Firmas", "en": "Signatures" }, "d": { "es": "Aval del director técnico y firma del representante legal o apoderado.", "en": "Technical director’s endorsement and the legal representative’s or attorney’s signature." } }
+			]
+		},
+		"recibo_pago": {
+			"tipo": "guia",
+			"emisor": "invima",
+			"enlace": "https://www.invima.gov.co",
+			"zonas": [
+				{ "n": { "es": "Código de tarifa", "en": "Fee code" }, "d": { "es": "El del trámite exacto (nuevo, renovación o modificación legal, técnica o técnico-legal) y del año en curso.", "en": "The one for the exact procedure (new, renewal, or legal/technical change) and the current year." } },
+				{ "n": { "es": "Valor pagado", "en": "Amount paid" }, "d": { "es": "Según el manual tarifario vigente del INVIMA.", "en": "According to INVIMA’s current fee schedule." } },
+				{ "n": { "es": "Quién paga", "en": "Who pays" }, "d": { "es": "Razón social y NIT de quien paga; sirve de referencia para el trámite.", "en": "Name and tax ID of the payer; used as a reference for the procedure." } }
+			]
+		},
+		"poder": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Poder_especial",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL TITULAR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INSTITUTO NACIONAL DE VIGILANCIA DE MEDICAMENTOS Y ALIMENTOS – INVIMA", "Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Poder especial para el trámite de [REGISTRO SANITARIO NUEVO / RENOVACIÓN / MODIFICACIÓN] del producto [NOMBRE DEL DISPOSITIVO MÉDICO]" },
+					{ "t": "p", "x": "[NOMBRE DEL REPRESENTANTE LEGAL], mayor de edad, identificado con cédula de ciudadanía No. [NÚMERO], en calidad de representante legal de [RAZÓN SOCIAL], NIT [NÚMERO], según consta en el certificado de existencia y representación legal, confiere poder especial, amplio y suficiente a [NOMBRE DEL APODERADO], identificado con cédula de ciudadanía No. [NÚMERO] [y tarjeta profesional de abogado No. NÚMERO, si aplica], para que en nombre de la empresa radique, adelante, responda requerimientos y se notifique del trámite indicado en el asunto ante el INVIMA." },
+					{ "t": "p", "x": "El apoderado queda facultado para [notificarse de los actos administrativos, interponer recursos, desistir y sustituir este poder]." },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] },
+					{ "t": "firma", "x": ["Acepto,", "[NOMBRE DEL APODERADO]", "C.C. [NÚMERO]"] },
+					{ "t": "nota", "x": "Si el poder se otorga en el exterior, debe ir apostillado o consularizado. También sirve un poder general (escritura pública o Cámara de Comercio donde figure el apoderado)." }
+				]
+			}
+		},
+		"registro_vigente": {
+			"tipo": "guia",
+			"emisor": "invima",
+			"zonas": [
+				{ "n": { "es": "Resolución del registro", "en": "Registration resolution" }, "d": { "es": "Número de registro (INVIMA [AAAA]DM-[NÚMERO]), titular, producto y vigencia.", "en": "Registration number (INVIMA [YYYY]DM-[NUMBER]), holder, product and validity." } },
+				{ "n": { "es": "Modificaciones posteriores", "en": "Later changes" }, "d": { "es": "Todas las resoluciones de modificación, en orden.", "en": "Every change resolution, in order." } },
+				{ "n": { "es": "Fecha de vencimiento", "en": "Expiry date" }, "d": { "es": "Para renovar, radica con al menos 3 meses de anticipación (Dec. 4725, art. 32).", "en": "To renew, file at least 3 months before expiry (Decree 4725, art. 32)." } }
+			]
+		},
+		"declaracion_sin_cambios": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Declaracion_informacion_sin_cambios",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL TITULAR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Declaración de información sin cambios – Renovación del registro sanitario INVIMA [NÚMERO DE REGISTRO]" },
+					{ "t": "p", "x": "[NOMBRE DEL REPRESENTANTE LEGAL], en calidad de representante legal de [RAZÓN SOCIAL], titular del registro sanitario INVIMA [NÚMERO] del producto [NOMBRE DEL DISPOSITIVO MÉDICO], expediente [NÚMERO], declara que la información científica que reposa en el expediente no ha cambiado y continúa vigente, por lo que, conforme al parágrafo 2 del artículo 32 del Decreto 4725 de 2005, no se anexa nuevamente." },
+					{ "t": "p", "x": "Los documentos que se mantienen sin cambios son:" },
+					{ "t": "lista", "x": ["[DOCUMENTO 1, FOLIO O FECHA]", "[DOCUMENTO 2, FOLIO O FECHA]"] },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] },
+					{ "t": "nota", "x": "No incluyas documentos vencidos (por ejemplo, un CVL de más de un año): esos se aportan de nuevo." }
+				]
+			}
+		},
+		"camara_comercio": {
+			"tipo": "guia",
+			"emisor": "autoridad",
+			"enlace": "https://www.rues.org.co",
+			"zonas": [
+				{ "n": { "es": "Razón social y NIT", "en": "Company name and tax ID" }, "d": { "es": "Iguales a los del formulario, el sticker y la autorización del fabricante.", "en": "Same as on the form, sticker and manufacturer’s authorization." } },
+				{ "n": { "es": "Objeto social", "en": "Corporate purpose" }, "d": { "es": "Debe incluir la importación o comercialización de dispositivos médicos.", "en": "Must cover importing or selling medical devices." } },
+				{ "n": { "es": "Representante legal", "en": "Legal representative" }, "d": { "es": "Quien firma el formulario y el poder.", "en": "The person who signs the form and the power of attorney." } },
+				{ "n": { "es": "Fecha de expedición", "en": "Issue date" }, "d": { "es": "Reciente: en la práctica, de menos de 3 meses.", "en": "Recent: in practice, less than 3 months old." } }
+			]
+		},
+		"autorizacion_fabricante": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Autorizacion_del_fabricante",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME] · [FULL ADDRESS, CITY, COUNTRY]" },
+					{ "t": "fecha", "x": "[CITY], [MONTH DD, YYYY]" },
+					{ "t": "dest", "x": ["To:", "INSTITUTO NACIONAL DE VIGILANCIA DE MEDICAMENTOS Y ALIMENTOS – INVIMA", "Bogotá D.C., Colombia"] },
+					{ "t": "asunto", "x": "Letter of authorization" },
+					{ "t": "p", "x": "[MANUFACTURER NAME], with address at [FULL ADDRESS, COUNTRY], legal manufacturer of the products listed below, hereby authorizes [IMPORTER LEGAL NAME], tax ID (NIT) [NUMBER], with address at [IMPORTER ADDRESS], [CITY], Colombia, to:" },
+					{ "t": "lista", "x": ["Import, sell and distribute the products in Colombia.", "Apply for and hold the sanitary registration before INVIMA. [Delete if the importer will not be the holder.]"] },
+					{ "t": "tabla", "cols": ["Product", "Models / references"], "filas": [["[PRODUCT NAME]", "[MODEL OR REFERENCE CODES]"], ["[PRODUCT NAME]", "[MODEL OR REFERENCE CODES]"]] },
+					{ "t": "p", "x": "This authorization is valid [until DATE / until revoked in writing]." },
+					{ "t": "firma", "x": ["[NAME OF AUTHORIZED SIGNATORY]", "[TITLE]", "[MANUFACTURER NAME] – signature and company seal"] }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE] · [DIRECCIÓN COMPLETA, CIUDAD, PAÍS]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INSTITUTO NACIONAL DE VIGILANCIA DE MEDICAMENTOS Y ALIMENTOS – INVIMA", "Bogotá D.C., Colombia"] },
+					{ "t": "asunto", "x": "Carta de autorización" },
+					{ "t": "p", "x": "[NOMBRE DEL FABRICANTE], con domicilio en [DIRECCIÓN COMPLETA, PAÍS], fabricante legal de los productos relacionados a continuación, autoriza a [RAZÓN SOCIAL DEL IMPORTADOR], NIT [NÚMERO], con domicilio en [DIRECCIÓN DEL IMPORTADOR], [CIUDAD], Colombia, para:" },
+					{ "t": "lista", "x": ["Importar, comercializar y distribuir los productos en Colombia.", "Solicitar y ser titular del registro sanitario ante el INVIMA. [Elimínalo si el importador no será titular.]"] },
+					{ "t": "tabla", "cols": ["Producto", "Modelos / referencias"], "filas": [["[NOMBRE DEL PRODUCTO]", "[CÓDIGOS DE MODELO O REFERENCIA]"], ["[NOMBRE DEL PRODUCTO]", "[CÓDIGOS DE MODELO O REFERENCIA]"]] },
+					{ "t": "p", "x": "Esta autorización es válida [hasta FECHA / hasta que se revoque por escrito]." },
+					{ "t": "firma", "x": ["[NOMBRE DE QUIEN FIRMA]", "[CARGO]", "[NOMBRE DEL FABRICANTE] – firma y sello"] }
+				]
+			}
+		},
+		"cvl": {
+			"tipo": "guia",
+			"emisor": "autoridad",
+			"zonas": [
+				{ "n": { "es": "Autoridad que lo emite", "en": "Issuing authority" }, "d": { "es": "Autoridad sanitaria del país de origen o de un país de referencia (UE, EE. UU., Canadá, Japón o Australia).", "en": "Health authority of the country of origin or a reference country (EU, USA, Canada, Japan or Australia)." } },
+				{ "n": { "es": "Fabricante", "en": "Manufacturer" }, "d": { "es": "Nombre y dirección del fabricante (también sirve como prueba de su existencia legal).", "en": "Manufacturer’s name and address (also serves as proof of its legal existence)." } },
+				{ "n": { "es": "Producto y referencias", "en": "Product and references" }, "d": { "es": "Nombre del dispositivo y todas las referencias o modelos que vas a registrar, iguales al formulario.", "en": "Device name and every reference or model you are registering, matching the form." } },
+				{ "n": { "es": "Fecha y vigencia", "en": "Date and validity" }, "d": { "es": "Si no dice vigencia, vale un año desde su expedición. No puede decir que es copia.", "en": "If no validity is stated, it is valid one year from issue. It must not say it is a copy." } },
+				{ "n": { "es": "Apostilla o legalización", "en": "Apostille or legalization" }, "d": { "es": "Apostilla (países del Convenio de La Haya) o consularización y legalización.", "en": "Apostille (Hague Convention countries) or consular legalization." } },
+				{ "n": { "es": "Traducción oficial", "en": "Official translation" }, "d": { "es": "Firmada por traductor oficial en cada página.", "en": "Signed by an official translator on every page." } }
+			]
+		},
+		"historial_comercial": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Historial_comercial",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME] · [FULL ADDRESS, CITY, COUNTRY]" },
+					{ "t": "fecha", "x": "[CITY], [MONTH DD, YYYY]" },
+					{ "t": "asunto", "x": "Commercial history and safety alerts – [PRODUCT NAME]" },
+					{ "t": "p", "x": "[MANUFACTURER NAME] certifies that the product [PRODUCT NAME], models [MODELS], is marketed in the following countries:" },
+					{ "t": "tabla", "cols": ["Country", "Marketed since", "Regulatory status"], "filas": [["[COUNTRY]", "[YEAR]", "[APPROVAL / REGISTRATION NUMBER]"], ["[COUNTRY]", "[YEAR]", "[APPROVAL / REGISTRATION NUMBER]"]] },
+					{ "t": "p", "x": "To date, the product [has had no safety alerts, recalls or field safety notices / has had the following safety alerts, recalls or field safety notices]:" },
+					{ "t": "tabla", "cols": ["Date", "Country", "Description", "Action taken"], "filas": [["[DATE]", "[COUNTRY]", "[DESCRIPTION OR “NONE”]", "[ACTION]"]] },
+					{ "t": "firma", "x": ["[NAME OF AUTHORIZED SIGNATORY]", "[TITLE]", "[MANUFACTURER NAME] – signature and company seal"] }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE] · [DIRECCIÓN COMPLETA, CIUDAD, PAÍS]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "asunto", "x": "Historial comercial y alertas sanitarias – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "p", "x": "[NOMBRE DEL FABRICANTE] certifica que el producto [NOMBRE DEL PRODUCTO], modelos [MODELOS], se comercializa en los siguientes países:" },
+					{ "t": "tabla", "cols": ["País", "Comercializado desde", "Estado regulatorio"], "filas": [["[PAÍS]", "[AÑO]", "[APROBACIÓN / NÚMERO DE REGISTRO]"], ["[PAÍS]", "[AÑO]", "[APROBACIÓN / NÚMERO DE REGISTRO]"]] },
+					{ "t": "p", "x": "A la fecha, el producto [no ha presentado alertas sanitarias, retiros ni avisos de seguridad / ha presentado las siguientes alertas sanitarias, retiros o avisos de seguridad]:" },
+					{ "t": "tabla", "cols": ["Fecha", "País", "Descripción", "Acción tomada"], "filas": [["[FECHA]", "[PAÍS]", "[DESCRIPCIÓN O “NINGUNA”]", "[ACCIÓN]"]] },
+					{ "t": "firma", "x": ["[NOMBRE DE QUIEN FIRMA]", "[CARGO]", "[NOMBRE DEL FABRICANTE] – firma y sello"] }
+				]
+			}
+		},
+		"declaracion_conformidad": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Declaracion_de_conformidad",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME] · [FULL ADDRESS, CITY, COUNTRY]" },
+					{ "t": "asunto", "x": "Declaration of conformity" },
+					{ "t": "p", "x": "Manufacturer: [MANUFACTURER NAME], [FULL ADDRESS, COUNTRY]." },
+					{ "t": "p", "x": "Product: [PRODUCT NAME] – generic name: [GENERIC NAME]." },
+					{ "t": "tabla", "cols": ["Family", "Model / reference", "Description"], "filas": [["[FAMILY AS ON THE FREE-SALE CERTIFICATE]", "[REFERENCE CODE]", "[SIZE, MATERIAL OR VARIANT]"], ["[FAMILY]", "[REFERENCE CODE]", "[DESCRIPTION]"]] },
+					{ "t": "p", "x": "We declare under our sole responsibility that the products listed above comply with the following standards:" },
+					{ "t": "lista", "x": ["[STANDARD, EDITION – e.g. ISO 13485:2016]", "[STANDARD, EDITION]"] },
+					{ "t": "firma", "x": ["[PLACE AND DATE]", "[NAME OF AUTHORIZED SIGNATORY]", "[TITLE] – signature and company seal"] },
+					{ "t": "nota", "x": "This declaration clarifies references and names; it does not replace the free-sale certificate." }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE] · [DIRECCIÓN COMPLETA, CIUDAD, PAÍS]" },
+					{ "t": "asunto", "x": "Declaración de conformidad" },
+					{ "t": "p", "x": "Fabricante: [NOMBRE DEL FABRICANTE], [DIRECCIÓN COMPLETA, PAÍS]." },
+					{ "t": "p", "x": "Producto: [NOMBRE DEL PRODUCTO] – nombre genérico: [NOMBRE GENÉRICO]." },
+					{ "t": "tabla", "cols": ["Familia", "Modelo / referencia", "Descripción"], "filas": [["[FAMILIA COMO APARECE EN EL CVL]", "[CÓDIGO DE REFERENCIA]", "[TAMAÑO, MATERIAL O VARIANTE]"], ["[FAMILIA]", "[CÓDIGO DE REFERENCIA]", "[DESCRIPCIÓN]"]] },
+					{ "t": "p", "x": "Declaramos bajo nuestra exclusiva responsabilidad que los productos relacionados cumplen las siguientes normas:" },
+					{ "t": "lista", "x": ["[NORMA, EDICIÓN – p. ej. ISO 13485:2016]", "[NORMA, EDICIÓN]"] },
+					{ "t": "firma", "x": ["[LUGAR Y FECHA]", "[NOMBRE DE QUIEN FIRMA]", "[CARGO] – firma y sello"] },
+					{ "t": "nota", "x": "Esta declaración aclara referencias y nombres; no reemplaza el CVL." }
+				]
+			}
+		},
+		"ccaa": {
+			"tipo": "guia",
+			"emisor": "invima",
+			"zonas": [
+				{ "n": { "es": "Establecimiento certificado", "en": "Certified establishment" }, "d": { "es": "Razón social y dirección de la bodega, iguales a la Cámara de Comercio.", "en": "Company name and warehouse address, matching the chamber of commerce certificate." } },
+				{ "n": { "es": "Cobertura", "en": "Coverage" }, "d": { "es": "Debe cubrir el tipo de producto: dispositivos médicos, equipos biomédicos o tecnología controlada.", "en": "Must cover the product type: medical devices, biomedical equipment or controlled technology." } },
+				{ "n": { "es": "Número y fecha", "en": "Number and date" }, "d": { "es": "Se indican en el formulario; el INVIMA lo verifica en sus bases.", "en": "Stated in the form; INVIMA checks it in its records." } },
+				{ "n": { "es": "Vigencia", "en": "Validity" }, "d": { "es": "5 años desde su expedición.", "en": "5 years from issue." } }
+			]
+		},
+		"bpm_nacional": {
+			"tipo": "guia",
+			"emisor": "invima",
+			"zonas": [
+				{ "n": { "es": "Establecimiento fabricante", "en": "Manufacturing site" }, "d": { "es": "Razón social y dirección de la planta en Colombia.", "en": "Company name and plant address in Colombia." } },
+				{ "n": { "es": "Línea de producción", "en": "Production line" }, "d": { "es": "La línea del producto debe estar aprobada en el certificado.", "en": "The product’s line must be approved on the certificate." } },
+				{ "n": { "es": "Vigencia", "en": "Validity" }, "d": { "es": "5 años desde su expedición.", "en": "5 years from issue." } }
+			]
+		},
+		"certificado_calidad_fabricante": {
+			"tipo": "guia",
+			"emisor": "autoridad",
+			"zonas": [
+				{ "n": { "es": "Organismo certificador", "en": "Certification body" }, "d": { "es": "Organismo acreditado; no se acepta un documento emitido por el mismo fabricante.", "en": "Accredited body; a document issued by the manufacturer itself is not accepted." } },
+				{ "n": { "es": "Norma y alcance", "en": "Standard and scope" }, "d": { "es": "ISO 13485 (o equivalente) con un alcance que incluya el producto.", "en": "ISO 13485 (or equivalent) with a scope covering the product." } },
+				{ "n": { "es": "Sitio y vigencia", "en": "Site and validity" }, "d": { "es": "El sitio que fabrica el producto y fecha de vencimiento vigente.", "en": "The site that makes the product and a valid expiry date." } }
+			]
+		},
+		"descripcion": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "Descripcion_del_dispositivo",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Descripción del dispositivo médico – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "h", "x": "1. Indicaciones de uso" },
+					{ "t": "p", "x": "[COPIA LA INDICACIÓN DEL INSERTO O MANUAL DEL FABRICANTE]" },
+					{ "t": "h", "x": "2. Contraindicaciones" },
+					{ "t": "p", "x": "[SEGÚN EL INSERTO]" },
+					{ "t": "h", "x": "3. Advertencias y precauciones" },
+					{ "t": "p", "x": "[SEGÚN EL INSERTO]" },
+					{ "t": "h", "x": "4. Componentes principales y accesorios" },
+					{ "t": "tabla", "cols": ["Componente", "Material / composición", "Función"], "filas": [["[COMPONENTE]", "[MATERIAL]", "[FUNCIÓN]"]] },
+					{ "t": "h", "x": "5. Relación con el paciente" },
+					{ "t": "p", "x": "[TIPO Y DURACIÓN DEL CONTACTO: p. ej. piel intacta, menos de 60 minutos]" },
+					{ "t": "h", "x": "6. Funcionamiento" },
+					{ "t": "p", "x": "[CÓMO FUNCIONA EL DISPOSITIVO, EN PALABRAS SIMPLES]" },
+					{ "t": "h", "x": "7. Presentación comercial y referencias" },
+					{ "t": "tabla", "cols": ["Referencia", "Descripción", "Presentación comercial"], "filas": [["[REFERENCIA COMO EN EL CVL]", "[DESCRIPCIÓN]", "[p. ej. Caja x 10 unidades]"]] },
+					{ "t": "nota", "x": "Todo en español. Para equipos puedes adjuntar el manual o catálogo donde esté esta información." }
+				]
+			}
+		},
+		"estudios_tecnicos": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Resumen_verificacion_y_validacion",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME]" },
+					{ "t": "asunto", "x": "Design verification and validation summary – [PRODUCT NAME]" },
+					{ "t": "p", "x": "Product: [PRODUCT NAME], models [MODELS]. Test report reference: [REPORT NUMBER AND DATE]." },
+					{ "t": "tabla", "cols": ["Test", "Standard / method", "Acceptance criteria", "Result", "Pass / fail"], "filas": [["[TEST]", "[STANDARD]", "[CRITERIA]", "[RESULT FROM THE REPORT]", "[PASS]"], ["[TEST]", "[STANDARD]", "[CRITERIA]", "[RESULT FROM THE REPORT]", "[PASS]"]] },
+					{ "t": "p", "x": "Conclusion: [THE PRODUCT MEETS ITS SPECIFICATIONS / DESCRIBE DEVIATIONS]." },
+					{ "t": "firma", "x": ["[NAME]", "[QUALITY OR R&D MANAGER]", "Signature and date"] },
+					{ "t": "nota", "x": "Results must come from the manufacturer’s actual tests. Alternatively, submit the finished-product certificate of analysis with specifications and acceptance ranges." }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE]" },
+					{ "t": "asunto", "x": "Resumen de verificación y validación del diseño – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "p", "x": "Producto: [NOMBRE DEL PRODUCTO], modelos [MODELOS]. Informe de pruebas: [NÚMERO Y FECHA DEL INFORME]." },
+					{ "t": "tabla", "cols": ["Prueba", "Norma / método", "Criterio de aceptación", "Resultado", "Cumple"], "filas": [["[PRUEBA]", "[NORMA]", "[CRITERIO]", "[RESULTADO DEL INFORME]", "[SÍ]"], ["[PRUEBA]", "[NORMA]", "[CRITERIO]", "[RESULTADO DEL INFORME]", "[SÍ]"]] },
+					{ "t": "p", "x": "Conclusión: [EL PRODUCTO CUMPLE SUS ESPECIFICACIONES / DESCRIBE LAS DESVIACIONES]." },
+					{ "t": "firma", "x": ["[NOMBRE]", "[JEFE DE CALIDAD O DESARROLLO]", "Firma y fecha"] },
+					{ "t": "nota", "x": "Los resultados deben salir de las pruebas reales del fabricante. También sirve el certificado de análisis del producto terminado con especificaciones y rangos de aceptación." }
+				]
+			}
+		},
+		"esterilizacion": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Metodo_de_esterilizacion",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME]" },
+					{ "t": "asunto", "x": "Sterilization method – [PRODUCT NAME]" },
+					{ "t": "tabla", "cols": ["Item", "Information"], "filas": [["Method", "[ETHYLENE OXIDE / GAMMA / E-BEAM / STEAM]"], ["Reference standard", "[e.g. ISO 11135 / ISO 11137]"], ["Validation report", "[REPORT NUMBER, DATE, LABORATORY]"], ["Sterility assurance level", "[SAL FROM THE VALIDATION REPORT]"], ["Ethylene oxide residues (if EO)", "[EO AND ECH RESULTS PER ISO 10993-7]"]] },
+					{ "t": "p", "x": "Conclusion: [SUMMARY OF THE VALIDATION RESULTS]. The method matches the one stated on the labels and instructions for use." },
+					{ "t": "firma", "x": ["[NAME]", "[TITLE]", "Signature and date"] },
+					{ "t": "nota", "x": "If the device is not sterile from the factory but must be sterilized before use, submit instead a clarifying letter from the manufacturer stating the method to apply, also shown in the IFU and label." }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE]" },
+					{ "t": "asunto", "x": "Método de esterilización – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["Ítem", "Información"], "filas": [["Método", "[ÓXIDO DE ETILENO / RADIACIÓN GAMMA / HAZ DE ELECTRONES / VAPOR]"], ["Norma de referencia", "[p. ej. ISO 11135 / ISO 11137]"], ["Informe de validación", "[NÚMERO, FECHA, LABORATORIO]"], ["Nivel de aseguramiento de esterilidad", "[SAL DEL INFORME DE VALIDACIÓN]"], ["Residuos de óxido de etileno (si aplica)", "[RESULTADOS DE EO Y ECH SEGÚN ISO 10993-7]"]] },
+					{ "t": "p", "x": "Conclusión: [RESUMEN DE LOS RESULTADOS DE LA VALIDACIÓN]. El método coincide con el indicado en las etiquetas y el inserto." },
+					{ "t": "firma", "x": ["[NOMBRE]", "[CARGO]", "Firma y fecha"] },
+					{ "t": "nota", "x": "Si el producto no viene estéril de fábrica pero debe esterilizarse antes de usarlo, aporta en su lugar una carta aclaratoria del fabricante con el método a aplicar, indicado también en el inserto y la etiqueta." }
+				]
+			}
+		},
+		"disposicion_final": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "Disposicion_final",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL IMPORTADOR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Método de desecho o disposición final – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL], en calidad de importador autorizado del producto [NOMBRE DEL PRODUCTO], referencias [REFERENCIAS], fabricado por [NOMBRE DEL FABRICANTE], declara que al terminar su vida útil o su uso el producto debe desecharse así:" },
+					{ "t": "lista", "x": ["Clasificación del residuo: [p. ej. residuo biosanitario / residuo de aparatos eléctricos y electrónicos / residuo no peligroso].", "Manejo: [cómo se separa, empaca y entrega al gestor autorizado].", "Normativa: conforme a la normativa sanitaria y ambiental vigente sobre gestión de residuos."] },
+					{ "t": "p", "x": "Este método coincide con el indicado por el fabricante en el [inserto / manual], página [NÚMERO], que se adjunta." },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL O DIRECTOR TÉCNICO]", "C.C. [NÚMERO]", "[CARGO] – [RAZÓN SOCIAL]"] }
+				]
+			}
+		},
+		"vida_util": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Soporte_de_vida_util",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME]" },
+					{ "t": "asunto", "x": "Shelf-life study summary – [PRODUCT NAME]" },
+					{ "t": "tabla", "cols": ["Item", "Information"], "filas": [["Declared shelf life", "[YEARS, AS ON THE LABEL]"], ["Study type", "[REAL-TIME / ACCELERATED AGING, e.g. ASTM F1980]"], ["Conditions", "[TEMPERATURE, HUMIDITY, DURATION]"], ["Batches tested", "[BATCH NUMBERS]"], ["Tests after aging", "[e.g. sterility, package integrity, performance]"], ["Acceptance criteria", "[CRITERIA]"], ["Results", "[RESULTS FROM THE STUDY REPORT]"], ["Study report", "[REPORT NUMBER AND DATE]"]] },
+					{ "t": "p", "x": "Conclusion: [THE RESULTS SUPPORT A SHELF LIFE OF X YEARS]." },
+					{ "t": "firma", "x": ["[NAME]", "[TITLE]", "Signature and date"] },
+					{ "t": "h", "x": "If the product declares no shelf life" },
+					{ "t": "p", "x": "[MANUFACTURER NAME] states that the product [PRODUCT NAME], references [REFERENCES], does not declare a shelf life because [REASON, e.g. it is non-sterile and its materials do not degrade under the stated storage conditions]." },
+					{ "t": "nota", "x": "Results must come from the manufacturer’s actual study. INVIMA often asks for the full study, not only a summary, for sterile products. For biomedical equipment a manufacturer’s statement of service life is enough." }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE]" },
+					{ "t": "asunto", "x": "Resumen del estudio de vida útil – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["Ítem", "Información"], "filas": [["Vida útil declarada", "[AÑOS, COMO EN LA ETIQUETA]"], ["Tipo de estudio", "[TIEMPO REAL / ENVEJECIMIENTO ACELERADO, p. ej. ASTM F1980]"], ["Condiciones", "[TEMPERATURA, HUMEDAD, DURACIÓN]"], ["Lotes evaluados", "[NÚMEROS DE LOTE]"], ["Pruebas después del envejecimiento", "[p. ej. esterilidad, integridad del empaque, desempeño]"], ["Criterios de aceptación", "[CRITERIOS]"], ["Resultados", "[RESULTADOS DEL INFORME DEL ESTUDIO]"], ["Informe del estudio", "[NÚMERO Y FECHA]"]] },
+					{ "t": "p", "x": "Conclusión: [LOS RESULTADOS RESPALDAN UNA VIDA ÚTIL DE X AÑOS]." },
+					{ "t": "firma", "x": ["[NOMBRE]", "[CARGO]", "Firma y fecha"] },
+					{ "t": "h", "x": "Si el producto no declara vida útil" },
+					{ "t": "p", "x": "[NOMBRE DEL FABRICANTE] aclara que el producto [NOMBRE DEL PRODUCTO], referencias [REFERENCIAS], no declara vida útil porque [MOTIVO, p. ej. no es estéril y sus materiales no se degradan en las condiciones de almacenamiento indicadas]." },
+					{ "t": "nota", "x": "Los resultados deben salir del estudio real del fabricante. En productos estériles el INVIMA suele pedir el desarrollo completo del estudio, no solo el resumen. Para equipos biomédicos basta una declaración de vida útil del fabricante." }
+				]
+			}
+		},
+		"seguridad_electrica": {
+			"tipo": "guia",
+			"emisor": "laboratorio",
+			"zonas": [
+				{ "n": { "es": "Laboratorio de ensayo", "en": "Test laboratory" }, "d": { "es": "Laboratorio acreditado, con número y fecha del informe.", "en": "Accredited laboratory, with report number and date." } },
+				{ "n": { "es": "Normas", "en": "Standards" }, "d": { "es": "IEC 60601-1 (seguridad) y IEC 60601-1-2 (compatibilidad electromagnética), edición vigente, más las particulares que apliquen.", "en": "IEC 60601-1 (safety) and IEC 60601-1-2 (EMC), current edition, plus any applicable particular standards." } },
+				{ "n": { "es": "Equipo ensayado", "en": "Equipment tested" }, "d": { "es": "Marca y modelo iguales a los que registras.", "en": "Brand and model matching those you are registering." } },
+				{ "n": { "es": "Conclusión", "en": "Conclusion" }, "d": { "es": "Resultado “cumple” (pass) del informe.", "en": "The report’s “pass” result." } }
+			]
+		},
+		"declaracion_manuales": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "Declaracion_manuales_en_castellano",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL IMPORTADOR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Declaración sobre manuales en castellano – [NOMBRE DEL EQUIPO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL], importador del equipo biomédico [NOMBRE DEL EQUIPO], modelos [MODELOS], fabricado por [NOMBRE DEL FABRICANTE], declara que posee los manuales de operación y mantenimiento en idioma castellano y que los entregará a cada usuario junto con el equipo." },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] }
+				]
+			}
+		},
+		"informacion_cientifica": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Resumen_informacion_cientifica",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Información científica que respalda la seguridad – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "h", "x": "1. Evaluación biológica (ISO 10993-1)" },
+					{ "t": "p", "x": "Tipo de contacto con el paciente: [p. ej. piel lesionada, menos de 24 horas]." },
+					{ "t": "tabla", "cols": ["Ensayo", "Norma", "Laboratorio e informe", "Resultado"], "filas": [["Citotoxicidad", "ISO 10993-5", "[LABORATORIO, No. DE INFORME]", "[RESULTADO DEL INFORME]"], ["Sensibilización", "ISO 10993-10", "[LABORATORIO, No. DE INFORME]", "[RESULTADO DEL INFORME]"], ["Irritación / reactividad intracutánea", "ISO 10993-23", "[LABORATORIO, No. DE INFORME]", "[RESULTADO DEL INFORME]"]] },
+					{ "t": "h", "x": "2. Seguridad eléctrica y compatibilidad electromagnética (solo dispositivos activos)" },
+					{ "t": "p", "x": "[NORMAS IEC, LABORATORIO Y RESULTADO, O “NO APLICA”]" },
+					{ "t": "h", "x": "3. Literatura de soporte (si es una tecnología conocida)" },
+					{ "t": "lista", "x": ["[AUTOR, AÑO, TÍTULO, REVISTA INDEXADA]"] },
+					{ "t": "nota", "x": "Incluye solo los ensayos que el fabricante realizó y según el tipo de contacto. Los estudios pueden ir en su idioma con resumen en castellano." }
+				]
+			}
+		},
+		"analisis_riesgos": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Analisis_de_riesgos",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME]" },
+					{ "t": "asunto", "x": "Risk analysis (ISO 14971) – [PRODUCT NAME]" },
+					{ "t": "tabla", "cols": ["No.", "Hazard", "Cause", "Severity", "Occurrence", "Detectability", "Control measure", "Residual risk"], "filas": [["1", "[HAZARD]", "[CAUSE]", "[S]", "[O]", "[D]", "[CONTROL]", "[ACCEPTABLE / NOT]"], ["2", "[HAZARD]", "[CAUSE]", "[S]", "[O]", "[D]", "[CONTROL]", "[ACCEPTABLE / NOT]"]] },
+					{ "t": "p", "x": "Overall residual risk: [ACCEPTABLE, BENEFITS OUTWEIGH RISKS]." },
+					{ "t": "firma", "x": ["[NAME]", "[TITLE]", "Signature and date"] }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE]" },
+					{ "t": "asunto", "x": "Análisis de riesgos (ISO 14971) – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["No.", "Peligro", "Causa", "Severidad", "Ocurrencia", "Detectabilidad", "Medida de control", "Riesgo residual"], "filas": [["1", "[PELIGRO]", "[CAUSA]", "[S]", "[O]", "[D]", "[CONTROL]", "[ACEPTABLE / NO]"], ["2", "[PELIGRO]", "[CAUSA]", "[S]", "[O]", "[D]", "[CONTROL]", "[ACEPTABLE / NO]"]] },
+					{ "t": "p", "x": "Riesgo residual global: [ACEPTABLE, LOS BENEFICIOS SUPERAN LOS RIESGOS]." },
+					{ "t": "firma", "x": ["[NOMBRE]", "[CARGO]", "Firma y fecha"] }
+				]
+			}
+		},
+		"lista_normas": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Lista_de_normas",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Lista de normas aplicadas – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["Norma", "Título", "Edición / año", "Aplicación"], "filas": [["ISO 13485", "Sistemas de gestión de la calidad para dispositivos médicos", "[AÑO]", "[TOTAL / PARCIAL]"], ["ISO 14971", "Gestión de riesgos para dispositivos médicos", "[AÑO]", "[TOTAL / PARCIAL]"], ["[NORMA]", "[TÍTULO]", "[AÑO]", "[TOTAL / PARCIAL]"]] },
+					{ "t": "nota", "x": "Deja solo las normas que el fabricante realmente aplicó, con su edición. Deben coincidir con la declaración de conformidad." }
+				]
+			}
+		},
+		"requisitos_esenciales": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Requisitos_esenciales",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Lista de requisitos esenciales de seguridad y funcionamiento – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["Requisito esencial", "¿Aplica?", "Cómo se cumple", "Evidencia"], "filas": [["Seguridad y desempeño según el uso previsto", "[SÍ / NO]", "[DISEÑO, NORMA O PRUEBA]", "[DOCUMENTO Y PÁGINA]"], ["Biocompatibilidad de los materiales", "[SÍ / NO]", "[ISO 10993]", "[DOCUMENTO Y PÁGINA]"], ["Esterilidad y empaque", "[SÍ / NO]", "[VALIDACIÓN]", "[DOCUMENTO Y PÁGINA]"], ["Etiquetado e instrucciones", "[SÍ / NO]", "[INSERTO]", "[DOCUMENTO Y PÁGINA]"]] },
+					{ "t": "nota", "x": "Las listas de chequeo del INVIMA no lo piden aparte: en la práctica lo cubren la declaración de conformidad, la lista de normas y el análisis de riesgos." }
+				]
+			}
+		},
+		"estudios_clinicos": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Resumen_evidencia_clinica",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Resumen de la evidencia clínica – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["Referencia", "Diseño del estudio", "Población", "Seguridad", "Efectividad", "Equivalencia con el producto"], "filas": [["[AUTOR, AÑO, REVISTA]", "[p. ej. ensayo controlado]", "[No. Y TIPO DE PACIENTES]", "[RESULTADOS]", "[RESULTADOS]", "[MISMA COMPOSICIÓN, MECANISMO E INDICACIÓN]"]] },
+					{ "t": "p", "x": "Conclusión: [LA EVIDENCIA RESPALDA LA SEGURIDAD Y EFECTIVIDAD PARA LA INDICACIÓN DECLARADA]." },
+					{ "t": "nota", "x": "Usa estudios publicados en revistas indexadas, idealmente de menos de 10 años y con el mayor nivel de evidencia. Si son de tecnologías equivalentes, explica la equivalencia." }
+				]
+			}
+		},
+		"tarjeta_implante": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "Tarjeta_de_implante",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Tarjeta de implante" },
+					{ "t": "sticker", "x": ["Producto: [NOMBRE] · Modelo: [MODELO]", "Lote / serie: ____________", "Fabricante: [NOMBRE Y DIRECCIÓN]", "Institución donde se implantó: ____________", "Fecha del implante: ____________", "Paciente (nombre y documento): ____________"] },
+					{ "t": "nota", "x": "La IPS la diligencia por triplicado: historia clínica, paciente y empresa proveedora (Dec. 4725, art. 40)." }
+				]
+			}
+		},
+		"certificado_estandares": {
+			"tipo": "guia",
+			"emisor": "autoridad",
+			"zonas": [
+				{ "n": { "es": "Entidad que certifica", "en": "Certifying body" }, "d": { "es": "Entidad nacional o internacional reconocida.", "en": "Recognized national or international body." } },
+				{ "n": { "es": "Marca y modelo", "en": "Brand and model" }, "d": { "es": "Los mismos del equipo que registras.", "en": "The same as the equipment you register." } },
+				{ "n": { "es": "Estándares de calidad", "en": "Quality standards" }, "d": { "es": "Si es importado, puede ser el certificado del sistema de calidad del fabricante con declaración de conformidad y CVL.", "en": "If imported, it can be the manufacturer’s quality system certificate with a declaration of conformity and free-sale certificate." } }
+			]
+		},
+		"ips_instalacion": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "IPS_de_instalacion",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL IMPORTADOR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Institución donde se instalará el equipo – [NOMBRE DEL EQUIPO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL] informa que el equipo [NOMBRE DEL EQUIPO], modelo [MODELO], se instalará en [NOMBRE DE LA IPS], ubicada en [DIRECCIÓN, CIUDAD]. [Si aún no se ha vendido: nos comprometemos a informar al INVIMA la institución donde se instale.]" },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] }
+				]
+			}
+		},
+		"declaracion_equipo": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Declaracion_del_fabricante_equipo",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER OR REPRESENTATIVE NAME] · [ADDRESS]" },
+					{ "t": "asunto", "x": "Declaration – [EQUIPMENT NAME], model [MODEL]" },
+					{ "t": "p", "x": "[NAME] declares that:" },
+					{ "t": "lista", "x": ["The equipment is not experimental.", "Its indications and uses are: [INDICATIONS].", "We can supply consumables, parts, spare parts and maintenance service for at least five (5) years, or for the equipment’s service life if shorter.", "We will provide training for operators and maintenance engineers or technicians.", "We will provide operation, installation and maintenance manuals in the original language and in Spanish."] },
+					{ "t": "firma", "x": ["[NAME]", "[TITLE]", "Signature and date"] }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE O REPRESENTANTE] · [DIRECCIÓN]" },
+					{ "t": "asunto", "x": "Declaración – [NOMBRE DEL EQUIPO], modelo [MODELO]" },
+					{ "t": "p", "x": "[NOMBRE] declara que:" },
+					{ "t": "lista", "x": ["El equipo no se encuentra en experimentación.", "Sus indicaciones y usos son: [INDICACIONES].", "Está en capacidad de suministrar insumos, partes, repuestos y servicio de mantenimiento durante al menos cinco (5) años, o durante la vida útil del equipo si es menor.", "Proporcionará capacitación a operadores e ingenieros o técnicos de mantenimiento.", "Suministrará los manuales de operación, instalación y mantenimiento en el idioma de origen y en castellano."] },
+					{ "t": "firma", "x": ["[NOMBRE]", "[CARGO]", "Firma y fecha"] }
+				]
+			}
+		},
+		"etiquetas_dm": {
+			"tipo": "guia",
+			"emisor": "fabricante",
+			"zonas": [
+				{ "n": { "es": "Nombre del producto y referencia", "en": "Product name and reference" }, "d": { "es": "Iguales al CVL y al formulario.", "en": "Matching the free-sale certificate and the form." } },
+				{ "n": { "es": "Fabricante", "en": "Manufacturer" }, "d": { "es": "Nombre y domicilio del fabricante.", "en": "Manufacturer’s name and address." } },
+				{ "n": { "es": "Símbolos internacionales", "en": "International symbols" }, "d": { "es": "Lote, fecha de vencimiento, estéril, un solo uso, consultar instrucciones (ISO 15223-1).", "en": "Lot, expiry date, sterile, single use, consult instructions (ISO 15223-1)." } },
+				{ "n": { "es": "Arte completo", "en": "Complete artwork" }, "d": { "es": "Arte original o brochure oficial, sin campos “XXXX” ni fotos; empaque primario y secundario.", "en": "Original artwork or official brochure, with no “XXXX” fields or photos; primary and secondary packaging." } },
+				{ "n": { "es": "Inserto en castellano", "en": "Insert in Spanish" }, "d": { "es": "Uso, presentación, precauciones, advertencias, disposición final, limpieza, almacenamiento.", "en": "Use, presentation, precautions, warnings, disposal, cleaning, storage." } }
+			]
+		},
+		"etiqueta_importador": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "Sticker_del_importador",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Sticker del importador" },
+					{ "t": "sticker", "x": ["Importado por: [RAZÓN SOCIAL DEL IMPORTADOR]", "[DIRECCIÓN], [CIUDAD], Colombia", "Producto: [NOMBRE DEL PRODUCTO]", "MODELO: XXXX", "Registro sanitario INVIMA: [NÚMERO]"] },
+					{ "t": "nota", "x": "Un solo sticker con “MODELO: XXXX” sirve para varios modelos. No debe tapar información de la etiqueta original. Para equipos IIb y III escribe “Permiso de comercialización No.”." }
+				]
+			}
+		},
+		"mod_soporte": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Solicitud_de_modificacion",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL TITULAR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Solicitud de modificación del registro sanitario INVIMA [NÚMERO] – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL], titular del registro sanitario indicado, solicita las siguientes modificaciones:" },
+					{ "t": "tabla", "cols": ["Tipo de modificación", "Actualmente figura en el registro", "Como debe figurar en la resolución"], "filas": [["[p. ej. Adición de referencias]", "[TEXTO ACTUAL O “COMO ACTUALMENTE FIGURA EN EL REGISTRO”]", "[TEXTO NUEVO]"]] },
+					{ "t": "p", "x": "Los cambios solicitados no afectan la seguridad ni la efectividad del dispositivo médico, ni modifican su diseño, la composición química de sus materiales, su fuente de energía o sus procesos de fabricación. Se adjuntan los soportes técnicos y legales." },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] }
+				]
+			}
+		},
+		"mod_importador_autorizacion": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Autorizacion_nuevo_importador",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL TITULAR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Autorización de inclusión de importador – registro sanitario INVIMA [NÚMERO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL], titular del registro sanitario INVIMA [NÚMERO] del producto [NOMBRE DEL PRODUCTO], autoriza la inclusión de [RAZÓN SOCIAL DEL NUEVO IMPORTADOR], NIT [NÚMERO], con domicilio en [DIRECCIÓN, CIUDAD], como [importador / importador y acondicionador], para [importar y comercializar / importar para uso propio] el producto en Colombia." },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL DEL TITULAR]"] }
+				]
+			}
+		},
+		"mod_importador_ccaa": {
+			"tipo": "plantilla",
+			"emisor": "importador",
+			"archivo": "Certificacion_uso_propio",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL NUEVO IMPORTADOR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Dirección de Dispositivos Médicos y Otras Tecnologías", "Bogotá D.C."] },
+					{ "t": "asunto", "x": "Certificación de uso propio – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL], [prestador de servicios de salud], certifica que importará el producto [NOMBRE DEL PRODUCTO], registro sanitario INVIMA [NÚMERO], exclusivamente para su uso propio dentro de sus instalaciones, sin comercializarlo ni distribuirlo a terceros. Por esta razón no aporta CCAA. Se adjunta [certificado de habilitación u otro soporte]." },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] },
+					{ "t": "nota", "x": "Úsalo solo si el nuevo importador es para uso propio. Si va a comercializar, aporta su CCAA vigente." }
+				]
+			}
+		},
+		"mod_importador_sticker": { "igual_a": "etiqueta_importador" },
+		"mod_cesion": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Documento_de_cesion",
+			"doc": {
+				"es": [
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "asunto", "x": "Documento de cesión del registro sanitario INVIMA [NÚMERO]" },
+					{ "t": "p", "x": "[RAZÓN SOCIAL DEL CEDENTE], NIT [NÚMERO], representada por [NOMBRE], titular del registro sanitario INVIMA [NÚMERO], expediente [NÚMERO], del producto [NOMBRE DEL PRODUCTO] [marca MARCA, si aplica], manifiesta su voluntad de ceder la titularidad de dicho registro a [RAZÓN SOCIAL DEL CESIONARIO], NIT [NÚMERO], representada por [NOMBRE]." },
+					{ "t": "p", "x": "[RAZÓN SOCIAL DEL CESIONARIO] acepta la cesión y asume las obligaciones como nuevo titular del registro sanitario." },
+					{ "t": "firma", "x": ["Cedente:", "[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO] – [RAZÓN SOCIAL DEL CEDENTE]"] },
+					{ "t": "firma", "x": ["Cesionario:", "[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO] – [RAZÓN SOCIAL DEL CESIONARIO]"] },
+					{ "t": "nota", "x": "Solo el titular actual puede ceder. También se aceptan dos documentos separados: uno de cesión y otro de aceptación." }
+				]
+			}
+		},
+		"mod_titular_autorizacion": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Autorizacion_fabricante_nuevo_titular",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME] · [FULL ADDRESS, CITY, COUNTRY]" },
+					{ "t": "fecha", "x": "[CITY], [MONTH DD, YYYY]" },
+					{ "t": "dest", "x": ["To:", "INVIMA – Bogotá D.C., Colombia"] },
+					{ "t": "asunto", "x": "Authorization for the new registration holder" },
+					{ "t": "p", "x": "[MANUFACTURER NAME], legal manufacturer of [PRODUCT NAME], covered by INVIMA sanitary registration [NUMBER], confirms its relationship with [NEW HOLDER LEGAL NAME], tax ID [NUMBER], and authorizes it to hold the sanitary registration and to import and sell the product in Colombia." },
+					{ "t": "firma", "x": ["[NAME OF AUTHORIZED SIGNATORY]", "[TITLE]", "Signature and company seal"] }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE] · [DIRECCIÓN COMPLETA, CIUDAD, PAÍS]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "dest", "x": ["Señores", "INVIMA – Bogotá D.C., Colombia"] },
+					{ "t": "asunto", "x": "Autorización al nuevo titular del registro" },
+					{ "t": "p", "x": "[NOMBRE DEL FABRICANTE], fabricante legal de [NOMBRE DEL PRODUCTO], amparado por el registro sanitario INVIMA [NÚMERO], confirma su relación con [RAZÓN SOCIAL DEL NUEVO TITULAR], NIT [NÚMERO], y la autoriza para ser titular del registro sanitario e importar y comercializar el producto en Colombia." },
+					{ "t": "firma", "x": ["[NOMBRE DE QUIEN FIRMA]", "[CARGO]", "Firma y sello"] }
+				]
+			}
+		},
+		"mod_fabricante_calidad": { "igual_a": "certificado_calidad_fabricante" },
+		"mod_fabricante_carta": {
+			"tipo": "plantilla",
+			"emisor": "fabricante",
+			"archivo": "Certificacion_producto_sin_cambios",
+			"doc": {
+				"en": [
+					{ "t": "membrete", "x": "[MANUFACTURER NAME] · [FULL ADDRESS, CITY, COUNTRY]" },
+					{ "t": "fecha", "x": "[CITY], [MONTH DD, YYYY]" },
+					{ "t": "asunto", "x": "Manufacturer’s certification – [PRODUCT NAME]" },
+					{ "t": "p", "x": "[MANUFACTURER NAME] certifies that the product [PRODUCT NAME], references [REFERENCES], manufactured at [NEW SITE NAME AND ADDRESS], keeps its characteristics exactly as authorized by INVIMA under sanitary registration [NUMBER], and that no change is made to its design, materials, energy source or manufacturing process." },
+					{ "t": "firma", "x": ["[NAME OF AUTHORIZED SIGNATORY]", "[TITLE]", "Signature and company seal"] }
+				],
+				"es": [
+					{ "t": "membrete", "x": "[NOMBRE DEL FABRICANTE] · [DIRECCIÓN COMPLETA, CIUDAD, PAÍS]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "asunto", "x": "Certificación del fabricante – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "p", "x": "[NOMBRE DEL FABRICANTE] certifica que el producto [NOMBRE DEL PRODUCTO], referencias [REFERENCIAS], fabricado en [NOMBRE Y DIRECCIÓN DEL NUEVO SITIO], mantiene sus características tal como están autorizadas por el INVIMA en el registro sanitario [NÚMERO], sin cambios en su diseño, materiales, fuente de energía ni proceso de fabricación." },
+					{ "t": "firma", "x": ["[NOMBRE DE QUIEN FIRMA]", "[CARGO]", "Firma y sello"] }
+				]
+			}
+		},
+		"mod_fabricante_cvl": { "igual_a": "cvl" },
+		"mod_fabricante_relacion": {
+			"tipo": "guia",
+			"emisor": "fabricante",
+			"zonas": [
+				{ "n": { "es": "Opción 1: contrato de maquila", "en": "Option 1: contract-manufacturing agreement" }, "d": { "es": "Firmado por el fabricante aprobado y el nuevo, con el producto, las obligaciones y el objeto del contrato.", "en": "Signed by the approved and the new manufacturer, with the product, obligations and purpose." } },
+				{ "n": { "es": "Opción 2: certificado de la casa matriz", "en": "Option 2: parent-company certificate" }, "d": { "es": "Que ambas plantas pertenecen al mismo grupo empresarial.", "en": "Stating both plants belong to the same corporate group." } },
+				{ "n": { "es": "Opción 3: CVL", "en": "Option 3: free-sale certificate" }, "d": { "es": "Que muestre el fabricante legal y la planta que se adiciona.", "en": "Showing the legal manufacturer and the plant being added." } }
+			]
+		},
+		"mod_fabricante_etiquetas": { "igual_a": "etiquetas_dm" },
+		"mod_referencias_justificacion": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Justificacion_adicion_de_referencias",
+			"doc": {
+				"es": [
+					{ "t": "membrete", "x": "[RAZÓN SOCIAL DEL TITULAR] · NIT [NÚMERO]" },
+					{ "t": "fecha", "x": "[CIUDAD], [DD] de [MES] de [AAAA]" },
+					{ "t": "asunto", "x": "Justificación de la adición de referencias – registro sanitario INVIMA [NÚMERO]" },
+					{ "t": "p", "x": "Se solicita adicionar las siguientes referencias al registro del producto [NOMBRE DEL PRODUCTO]. Las nuevas referencias mantienen la misma indicación de uso y el mismo principio de funcionamiento que las registradas; solo cambian en:" },
+					{ "t": "tabla", "cols": ["Referencia registrada", "Referencia nueva", "Diferencia"], "filas": [["[REFERENCIA]", "[REFERENCIA NUEVA]", "[p. ej. tamaño, color o presentación]"]] },
+					{ "t": "firma", "x": ["[NOMBRE DEL REPRESENTANTE LEGAL]", "C.C. [NÚMERO]", "Representante legal – [RAZÓN SOCIAL]"] }
+				]
+			}
+		},
+		"mod_referencias_cvl": { "igual_a": "cvl" },
+		"mod_referencias_tecnico": { "igual_a": "estudios_tecnicos" },
+		"mod_referencias_etiquetas": { "igual_a": "etiquetas_dm" },
+		"mod_etiquetas": {
+			"tipo": "plantilla",
+			"emisor": "titular",
+			"archivo": "Comparativo_de_etiquetas",
+			"doc": {
+				"es": [
+					{ "t": "asunto", "x": "Comparativo de etiquetas e inserto – [NOMBRE DEL PRODUCTO]" },
+					{ "t": "tabla", "cols": ["Elemento", "Versión aprobada", "Versión nueva", "Motivo del cambio"], "filas": [["[p. ej. Advertencias]", "[TEXTO ACTUAL]", "[TEXTO NUEVO]", "[MOTIVO]"], ["[ELEMENTO]", "[TEXTO ACTUAL]", "[TEXTO NUEVO]", "[MOTIVO]"]] },
+					{ "t": "nota", "x": "Adjunta las artes nuevas completas. Señalar qué cambió facilita la revisión." }
+				]
+			}
+		},
+		"mod_vida_util": { "igual_a": "vida_util" }
+	}
+}
