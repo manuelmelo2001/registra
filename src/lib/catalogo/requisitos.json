@@ -1,0 +1,1714 @@
+{
+	"version": 4,
+	"revisado": "2026-12-01",
+	"validado_por_experto": false,
+	"nota": "Cada requisito cita el artículo del que sale. 'base: norma' = texto del decreto; 'base: practica' = lo que el INVIMA pide o acepta en sus listas de chequeo, instructivos y formularios, o lo aceptado en expedientes aprobados. 'alternativas' = cartas o aclaraciones que el INVIMA acepta en lugar del documento exacto.",
+	"fuentes": [
+		{
+			"id": "d4725",
+			"nombre": "Decreto 4725 de 2005 (dispositivos médicos), compilado con Decretos 3275/2009, 1313/2010 y 582/2017",
+			"url": "https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_4725_2005.htm"
+		},
+		{
+			"id": "instructivo",
+			"nombre": "INVIMA, Instructivo de diligenciamiento de formatos de dispositivos médicos y equipos biomédicos (Grupo de Registros Sanitarios, 2025)",
+			"url": "https://www.invima.gov.co"
+		},
+		{
+			"id": "lista",
+			"nombre": "INVIMA, listas de chequeo \"Documentos para registro sanitario nuevo y renovación\" (dispositivo médico y equipo biomédico, riesgos I a III)",
+			"url": "https://www.invima.gov.co"
+		},
+		{
+			"id": "formulario_mod",
+			"nombre": "INVIMA, Formulario único de solicitud de modificaciones automáticas y requisitos por tipo de modificación",
+			"url": "https://www.invima.gov.co"
+		},
+		{
+			"id": "circular",
+			"nombre": "INVIMA, Circular Externa 5000-0001-22 (CVL y declaración de conformidad)",
+			"url": "https://www.invima.gov.co"
+		},
+		{
+			"id": "auto",
+			"nombre": "Requerimientos (autos) reales del INVIMA a expedientes de dispositivos médicos",
+			"url": ""
+		},
+		{
+			"id": "practica",
+			"nombre": "Expedientes aprobados por el INVIMA (práctica)",
+			"url": ""
+		}
+	],
+	"archivos": {
+		"max_kb": 10240,
+		"formatos": [
+			"pdf"
+		],
+		"formatos_imagen": [
+			"pdf",
+			"jpg",
+			"jpeg",
+			"png"
+		]
+	},
+	"grupos": [
+		{
+			"id": "solicitud",
+			"es": "Solicitud y pago",
+			"en": "Application and fee"
+		},
+		{
+			"id": "legal",
+			"es": "Documentos legales",
+			"en": "Legal documents"
+		},
+		{
+			"id": "origen",
+			"es": "Certificados del fabricante y del país de origen",
+			"en": "Manufacturer and country-of-origin certificates"
+		},
+		{
+			"id": "calidad",
+			"es": "Calidad y almacenamiento",
+			"en": "Quality and storage"
+		},
+		{
+			"id": "tecnico",
+			"es": "Información técnica",
+			"en": "Technical information"
+		},
+		{
+			"id": "etiquetado",
+			"es": "Etiquetas e instrucciones",
+			"en": "Labels and instructions"
+		},
+		{
+			"id": "modificacion",
+			"es": "Soportes de la modificación",
+			"en": "Supporting documents for the change"
+		}
+	],
+	"requisitos": [
+		{
+			"id": "formulario",
+			"grupo": "solicitud",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 a), 21 a) y 22 a)",
+			"titulo": {
+				"es": "Formulario de solicitud del INVIMA",
+				"en": "INVIMA application form"
+			},
+			"que_es": {
+				"es": "El formato oficial del INVIMA para el trámite, diligenciado y firmado. Para dispositivos médicos debe indicar, entre otros: nombre genérico o marca, presentación comercial, fabricante, modalidad, vida útil (si aplica), clase de riesgo, indicaciones, código internacional (GMDN, ECRI u otro) y advertencias.",
+				"en": "INVIMA's official form for the procedure, completed and signed. For medical devices it must state, among others: generic name or brand, commercial presentation, manufacturer, registration type, shelf life (if any), risk class, indications, international code (GMDN, ECRI or similar) and warnings."
+			},
+			"errores": {
+				"es": [
+					"Usar una versión vieja del formato: descárgalo siempre de la página del INVIMA.",
+					"Que la clase, el nombre o los modelos no coincidan con el resto de documentos.",
+					"Olvidar el código GMDN o equivalente.",
+					"Que las referencias del formulario no sean exactamente las del CVL: el INVIMA exige que sean trazables entre formulario, CVL y etiquetas."
+				],
+				"en": [
+					"Using an outdated version of the form: always download it from INVIMA's website.",
+					"Class, name or models that don't match the other documents.",
+					"Leaving out the GMDN (or equivalent) code.",
+					"References in the form that don’t exactly match the free-sale certificate: INVIMA requires the form, certificate and labels to be traceable to each other."
+				]
+			},
+			"aplica": {},
+			"alternativas": [
+				{
+					"fuente": "instructivo",
+					"es": "Debe ir en Excel copiable (con el listado de referencias si aplica), avalado por el director técnico del importador y firmado por el representante legal o el apoderado.",
+					"en": "It must be an editable Excel file (with the reference list if applicable), endorsed by the importer’s technical director and signed by the legal representative or attorney."
+				},
+				{
+					"fuente": "formulario_mod",
+					"es": "En modificaciones, en \"Actualmente figura en el registro\" se acepta escribir \"COMO ACTUALMENTE FIGURA EN EL REGISTRO\" para lo que no cambia.",
+					"en": "For changes, writing \"AS IT CURRENTLY APPEARS IN THE REGISTRATION\" is accepted for fields that don’t change."
+				}
+			]
+		},
+		{
+			"id": "recibo_pago",
+			"grupo": "solicitud",
+			"base": "norma",
+			"obligatorio": false,
+			"fuente": "Dec. 4725, art. 19 c)",
+			"titulo": {
+				"es": "Comprobante de pago de la tarifa (referencia)",
+				"en": "Proof of fee payment (reference)"
+			},
+			"que_es": {
+				"es": "El pago de la tarifa del INVIMA. En la práctica sirve como referencia de quién paga el trámite; el pago se valida en la plataforma.",
+				"en": "Payment of the INVIMA fee. In practice it serves as a reference of who pays; payment is validated on the platform."
+			},
+			"errores": {
+				"es": [
+					"Pagar el código de tarifa de otro trámite (nuevo, renovación y modificación tienen tarifas distintas).",
+					"Usar la tarifa del año anterior: se actualiza cada año."
+				],
+				"en": [
+					"Paying the fee code of a different procedure (new, renewal and change have different fees).",
+					"Using last year's fee: it is updated every year."
+				]
+			},
+			"aplica": {},
+			"recomendado": true,
+			"alternativas": [
+				{
+					"fuente": "instructivo",
+					"es": "Microempresas pueden acogerse a la excepción de pago (Ley 2069 de 2020) con los códigos que indica el formulario.",
+					"en": "Micro-businesses may use the fee exemption (Law 2069 of 2020) with the codes stated in the form."
+				}
+			]
+		},
+		{
+			"id": "poder",
+			"grupo": "solicitud",
+			"base": "norma",
+			"obligatorio": false,
+			"fuente": "Dec. 4725, art. 19 b)",
+			"titulo": {
+				"es": "Poder para el trámite (si aplica)",
+				"en": "Power of attorney (if applicable)"
+			},
+			"que_es": {
+				"es": "Solo si el trámite lo radica alguien distinto al representante legal del titular: el poder que lo autoriza.",
+				"en": "Only if someone other than the holder's legal representative files the application: the power of attorney that authorizes them."
+			},
+			"errores": {
+				"es": [
+					"Poder sin firma del representante legal que figura en la Cámara de Comercio.",
+					"Poder que no nombra el producto o el tipo de trámite."
+				],
+				"en": [
+					"Power not signed by the legal representative listed in the chamber of commerce certificate.",
+					"Power that doesn't name the product or the type of procedure."
+				]
+			},
+			"aplica": {},
+			"alternativas": [
+				{
+					"fuente": "instructivo",
+					"es": "Sirve un poder especial (poderdante, abogado y trámites autorizados) o uno general (escritura pública o Cámara de Comercio donde figure el apoderado). Si se otorga en el exterior, debe ir apostillado.",
+					"en": "Either a special power (grantor, attorney and authorized procedures) or a general one (public deed or chamber of commerce certificate naming the attorney). If granted abroad, it must be apostilled."
+				}
+			]
+		},
+		{
+			"id": "registro_vigente",
+			"grupo": "solicitud",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 30 y 32",
+			"titulo": {
+				"es": "Copia del registro sanitario actual",
+				"en": "Copy of the current sanitary registration"
+			},
+			"que_es": {
+				"es": "La resolución del registro que vas a renovar o modificar, con sus modificaciones anteriores si las tiene.",
+				"en": "The resolution of the registration you are renewing or changing, including any previous changes."
+			},
+			"errores": {
+				"es": [
+					"Adjuntar solo la primera resolución y omitir las modificaciones posteriores."
+				],
+				"en": [
+					"Attaching only the original resolution and leaving out later changes."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"renovacion",
+					"modificacion"
+				]
+			}
+		},
+		{
+			"id": "declaracion_sin_cambios",
+			"grupo": "solicitud",
+			"base": "norma",
+			"obligatorio": false,
+			"fuente": "Dec. 4725, art. 32 par. 2",
+			"titulo": {
+				"es": "Declaración de información sin cambios (si aplica)",
+				"en": "Statement that information is unchanged (if applicable)"
+			},
+			"que_es": {
+				"es": "Si la información del expediente no ha cambiado, el titular puede presentar una declaración en ese sentido en lugar de anexarla otra vez.",
+				"en": "If the information in the file hasn't changed, the holder may submit a statement saying so instead of attaching it again."
+			},
+			"errores": {
+				"es": [
+					"Usarla para documentos que sí cambiaron o que ya vencieron (por ejemplo, un CVL de más de un año)."
+				],
+				"en": [
+					"Using it for documents that did change or have expired (for example, a free-sale certificate older than one year)."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "camara_comercio",
+			"grupo": "legal",
+			"base": "practica",
+			"obligatorio": false,
+			"fuente": "Dec. 4725, arts. 19 a) y 29 c)",
+			"titulo": {
+				"es": "Existencia y representación legal del titular / importador",
+				"en": "Certificate of incorporation of the holder / importer"
+			},
+			"que_es": {
+				"es": "Para empresas colombianas el INVIMA consulta la existencia y representación legal en el RUES (Decreto antitrámites 019 de 2012). Adjuntar el certificado de Cámara de Comercio es recomendable para que el expediente quede completo.",
+				"en": "For Colombian companies INVIMA checks legal existence in the RUES registry (anti-red-tape Decree 019 of 2012). Attaching the chamber of commerce certificate is recommended so the file is complete."
+			},
+			"errores": {
+				"es": [
+					"Certificado con más de 3 meses de expedido (es la práctica habitual del INVIMA).",
+					"Que el objeto social no incluya la importación o comercialización de dispositivos médicos.",
+					"En una modificación de titular o importador: debe mostrar ya el nombre, la dirección o el representante nuevos."
+				],
+				"en": [
+					"Certificate issued more than 3 months ago (INVIMA's usual practice).",
+					"Corporate purpose that doesn't cover importing or selling medical devices.",
+					"For a change of holder or importer: it must already show the new name, address or representative."
+				]
+			},
+			"aplica": {},
+			"recomendado": true
+		},
+		{
+			"id": "autorizacion_fabricante",
+			"grupo": "legal",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 29 d)",
+			"titulo": {
+				"es": "Autorización del fabricante al importador",
+				"en": "Manufacturer's letter of authorization"
+			},
+			"que_es": {
+				"es": "Carta firmada por el fabricante o titular que indica el nombre y domicilio del importador y los roles que tendrá (importar, comercializar y/o ser titular del registro).",
+				"en": "Letter signed by the manufacturer or holder stating the importer’s name and address and its roles (import, sell and/or hold the registration)."
+			},
+			"errores": {
+				"es": [
+					"Que no nombre los productos o modelos.",
+					"Que el nombre del importador no coincida exactamente con la Cámara de Comercio.",
+					"En inglés sin traducción oficial.",
+					"Que no diga expresamente si el importador también será titular."
+				],
+				"en": [
+					"Doesn't name the products or models.",
+					"Importer's name doesn't exactly match its chamber of commerce certificate.",
+					"In English without an official translation.",
+					"Not stating explicitly whether the importer will also hold the registration."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "cvl",
+			"grupo": "origen",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 l), 19 a), 29 b) y 29 c)",
+			"titulo": {
+				"es": "Certificado de Venta Libre (CVL) del país de origen",
+				"en": "Certificate of Free Sale (CFS) from the country of origin"
+			},
+			"que_es": {
+				"es": "Certificado de la autoridad sanitaria del país de origen que dice que el producto está autorizado allá. Si no se usa en el país de origen, además el certificado de venta libre de un país de referencia (Unión Europea, Estados Unidos, Canadá, Japón o Australia).",
+				"en": "Certificate from the health authority of the country of origin stating the product is authorized there. If it isn't used in the country of origin, also the free-sale certificate from a reference country (EU, USA, Canada, Japan or Australia)."
+			},
+			"errores": {
+				"es": [
+					"Sin apostilla o legalización consular (art. 44).",
+					"Que no nombre todos los modelos o referencias que vas a registrar.",
+					"Sin fecha de vencimiento y con más de un año de expedido (art. 44).",
+					"En otro idioma sin traducción oficial.",
+					"Que diga que es una copia.",
+					"Falta la traducción oficial firmada en cada página: el CVL es el documento que siempre la necesita."
+				],
+				"en": [
+					"Missing apostille or consular legalization (art. 44).",
+					"Doesn't list every model or reference you are registering.",
+					"No expiry date and issued more than one year ago (art. 44).",
+					"Not in Spanish and without an official translation.",
+					"Stating that it is a copy.",
+					"Missing the signed official translation on every page: the certificate is the document that always needs it."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "practica",
+					"es": "El mismo CVL sirve como prueba de existencia legal del fabricante: no hace falta un certificado aparte.",
+					"en": "The free-sale certificate itself serves as proof of the manufacturer’s legal existence: no separate certificate is needed."
+				},
+				{
+					"fuente": "instructivo",
+					"es": "Si el nombre del producto del CVL no coincide con el que vas a registrar, se acepta una declaración del fabricante que aclare el nombre.",
+					"en": "If the product name on the certificate doesn’t match the one you are registering, a manufacturer’s statement clarifying the name is accepted."
+				},
+				{
+					"fuente": "lista",
+					"es": "Si el CVL solo nombra familias, la declaración de conformidad del fabricante puede aclarar qué referencias hay en cada familia (pero no reemplaza al CVL).",
+					"en": "If the certificate only names product families, the manufacturer’s declaration of conformity can clarify which references belong to each family (but it does not replace the certificate)."
+				}
+			]
+		},
+		{
+			"id": "historial_comercial",
+			"grupo": "origen",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 29 a)",
+			"titulo": {
+				"es": "Historial comercial y alertas",
+				"en": "Commercial history and safety alerts"
+			},
+			"que_es": {
+				"es": "Documento del fabricante con algunos países donde se vende el dispositivo y las alertas relacionadas con él (o la declaración de que no ha tenido).",
+				"en": "Manufacturer's statement listing some countries where the device is sold and any related safety alerts (or a statement that there have been none)."
+			},
+			"errores": {
+				"es": [
+					"No mencionar las alertas, ni siquiera para decir que no hay."
+				],
+				"en": [
+					"Not addressing alerts at all, not even to say there are none."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "declaracion_conformidad",
+			"grupo": "origen",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 i); Circular 5000-0001-22",
+			"titulo": {
+				"es": "Declaración de conformidad del fabricante",
+				"en": "Manufacturer’s declaration of conformity"
+			},
+			"que_es": {
+				"es": "Emitida por el fabricante, con su razón social y domicilio, el nombre del producto, sus referencias o modelos y las normas usadas en el diseño y la fabricación. Sirve para aclarar referencias, familias o nombres.",
+				"en": "Issued by the manufacturer, with its name and address, the product name, its references or models and the standards used in design and manufacturing. It is used to clarify references, families or names."
+			},
+			"errores": {
+				"es": [
+					"Usarla para reemplazar el CVL: solo aclara, no lo sustituye.",
+					"Referencias agrupadas por modelo cuando el fabricante las identifica una por una en las etiquetas."
+				],
+				"en": [
+					"Using it to replace the free-sale certificate: it only clarifies, it doesn’t substitute it.",
+					"References grouped by model when the manufacturer identifies them one by one on the labels."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "ccaa",
+			"grupo": "calidad",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 10 y 18 b)",
+			"titulo": {
+				"es": "Certificado de Capacidad de Almacenamiento y Acondicionamiento (CCAA) del importador",
+				"en": "Importer's storage capacity certificate (CCAA)"
+			},
+			"que_es": {
+				"es": "Certificado del INVIMA para la bodega del importador. El INVIMA lo verifica en sus bases (Decreto 019 de 2012): en el formulario se indican su número y fecha; adjuntar la copia ayuda. Debe cubrir el tipo de producto (dispositivos médicos, equipos biomédicos, tecnología controlada).",
+				"en": "INVIMA certificate for the importer’s warehouse. INVIMA checks it in its own records (Decree 019 of 2012): its number and date go in the form; attaching a copy helps. It must cover the product type (medical devices, biomedical equipment, controlled technology)."
+			},
+			"errores": {
+				"es": [
+					"CCAA vencido o a punto de vencer.",
+					"Que no cubra este tipo de producto.",
+					"Que la dirección no coincida con la de la Cámara de Comercio."
+				],
+				"en": [
+					"CCAA expired or about to expire.",
+					"Doesn't cover this type of product.",
+					"Address doesn't match the chamber of commerce certificate."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "instructivo",
+					"es": "Importación para uso propio (el producto no sale de la institución y no es de un solo uso): se reemplaza por una certificación de que el producto es para uso propio y no se comercializará.",
+					"en": "Import for own use (the product stays in the institution and is not single-use): replaced by a statement that the product is for own use and won’t be sold."
+				},
+				{
+					"fuente": "instructivo",
+					"es": "Si el CCAA no cubre la nueva línea de productos: copia del radicado de notificación de la nueva línea al Grupo Técnico de Dispositivos Médicos.",
+					"en": "If the CCAA doesn’t cover the new product line: copy of the filing that notified the new line to INVIMA’s Medical Devices Technical Group."
+				}
+			]
+		},
+		{
+			"id": "bpm_nacional",
+			"grupo": "calidad",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 8 y 18 b)",
+			"titulo": {
+				"es": "Certificado de Buenas Prácticas de Manufactura (BPM)",
+				"en": "Good Manufacturing Practice (GMP) certificate"
+			},
+			"que_es": {
+				"es": "Certificado BPM del INVIMA para el establecimiento fabricante en Colombia.",
+				"en": "INVIMA's GMP certificate for the manufacturing site in Colombia."
+			},
+			"errores": {
+				"es": [
+					"Certificado vencido (vale 5 años).",
+					"Que no cubra la línea de producción del producto."
+				],
+				"en": [
+					"Expired certificate (valid for 5 years).",
+					"Doesn't cover the product's production line."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"nacional"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "certificado_calidad_fabricante",
+			"grupo": "calidad",
+			"base": "norma",
+			"obligatorio": false,
+			"fuente": "Dec. 4725, art. 18 b) (\"o su equivalente\")",
+			"titulo": {
+				"es": "Certificado del sistema de calidad del fabricante (ISO 13485 o equivalente)",
+				"en": "Manufacturer's quality system certificate (ISO 13485 or equivalent)"
+			},
+			"que_es": {
+				"es": "El decreto pide la certificación del sistema de calidad (CCAA, BPM o su equivalente). Para un fabricante extranjero suele presentarse su ISO 13485 vigente. Recomendado.",
+				"en": "The decree asks for the quality system certificate (CCAA, GMP or equivalent). For a foreign manufacturer, its current ISO 13485 is usually submitted. Recommended."
+			},
+			"errores": {
+				"es": [
+					"Certificado vencido o que no cubre el sitio que fabrica el producto."
+				],
+				"en": [
+					"Expired certificate, or one that doesn't cover the site that makes the product."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "descripcion",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 c)",
+			"titulo": {
+				"es": "Descripción del dispositivo",
+				"en": "Device description"
+			},
+			"que_es": {
+				"es": "En español: indicaciones, contraindicaciones, advertencias, componentes principales, accesorios, relación con el paciente y funcionamiento. Debe reflejar la presentación comercial.",
+				"en": "In Spanish: indications, contraindications, warnings, main components, accessories, patient contact and how it works. It must reflect the commercial presentation."
+			},
+			"errores": {
+				"es": [
+					"Usar un folleto comercial en lugar de una descripción técnica.",
+					"Que los modelos no coincidan con el CVL y las etiquetas."
+				],
+				"en": [
+					"Using a sales brochure instead of a technical description.",
+					"Models that don't match the free-sale certificate and labels."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "instructivo",
+					"es": "Para equipos se puede adjuntar el manual, catálogo o instructivo de uso donde esté esa información.",
+					"en": "For equipment, the manual, catalogue or instructions for use containing that information can be attached."
+				}
+			]
+		},
+		{
+			"id": "estudios_tecnicos",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 d) y par. 3",
+			"titulo": {
+				"es": "Estudios técnicos y comprobaciones analíticas",
+				"en": "Technical studies and analytical verification"
+			},
+			"que_es": {
+				"es": "Resumen de la verificación y validación del diseño (informe de pruebas) o certificado de análisis del producto terminado con especificaciones y rangos de aceptación. Para clases I, IIa y IIb, el CVL de un país de referencia con no más de un año puede reemplazarlo (par. 3).",
+				"en": "Summary of design verification and validation (test report) or certificate of analysis of the finished product with specifications and acceptance ranges. For classes I, IIa and IIb, a free-sale certificate from a reference country, no more than one year old, can replace it (par. 3)."
+			},
+			"errores": {
+				"es": [
+					"Certificado de análisis sin valores o rangos de aceptación.",
+					"Informe de un lote o modelo distinto al que se registra."
+				],
+				"en": [
+					"Certificate of analysis without acceptance values or ranges.",
+					"Report for a different batch or model than the one being registered."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "lista",
+					"es": "Sirve cualquiera de los dos: el resumen de verificación y validación del diseño, o el certificado de análisis del producto terminado con especificaciones y rangos de aceptación.",
+					"en": "Either one works: the design verification and validation summary, or the finished-product certificate of analysis with specifications and acceptance ranges."
+				},
+				{
+					"fuente": "instructivo",
+					"es": "Los estudios pueden venir en su idioma original con un resumen en castellano (art. 49).",
+					"en": "Studies may be in their original language with a Spanish summary (art. 49)."
+				}
+			]
+		},
+		{
+			"id": "esterilizacion",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 e)",
+			"titulo": {
+				"es": "Método de esterilización",
+				"en": "Sterilization method"
+			},
+			"que_es": {
+				"es": "Cómo se esteriliza el producto y su validación (por ejemplo, óxido de etileno o radiación, con la norma ISO aplicada).",
+				"en": "How the product is sterilized and its validation (e.g. ethylene oxide or radiation, with the ISO standard applied)."
+			},
+			"errores": {
+				"es": [
+					"Nombrar el método sin el soporte de su validación.",
+					"Esterilización por óxido de etileno sin el estudio de residuos (EO y ECH).",
+					"Que el método no coincida con el del inserto y las etiquetas."
+				],
+				"en": [
+					"Naming the method without supporting validation.",
+					"Ethylene oxide sterilization without the residue study (EO and ECH).",
+					"Method that doesn’t match the insert and labels."
+				]
+			},
+			"aplica": {
+				"caracteristica": "esteril",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "instructivo",
+					"es": "Si el producto no viene estéril de fábrica pero debe esterilizarse antes de usarlo: carta aclaratoria del fabricante, con el método indicado en el inserto y la etiqueta.",
+					"en": "If the product isn’t sterile from the factory but must be sterilized before use: a clarifying letter from the manufacturer, with the method stated in the insert and label."
+				}
+			]
+		},
+		{
+			"id": "disposicion_final",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 f)",
+			"titulo": {
+				"es": "Método de desecho o disposición final",
+				"en": "Disposal method"
+			},
+			"que_es": {
+				"es": "Cómo se desecha el producto al terminar su uso (por ejemplo, como residuo biológico o de aparatos eléctricos).",
+				"en": "How the product is disposed of at the end of its use (e.g. as biohazard or electronic waste)."
+			},
+			"errores": {
+				"es": [
+					"Texto genérico que no corresponde al tipo de producto."
+				],
+				"en": [
+					"Generic text that doesn't fit the type of product."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "lista",
+					"es": "Si el fabricante no la emite, se acepta la descripción del importador (carta firmada) junto con el inserto o manual donde aparezca el método de desecho.",
+					"en": "If the manufacturer doesn’t issue it, the importer’s description (signed letter) is accepted together with the insert or manual showing the disposal method."
+				}
+			]
+		},
+		{
+			"id": "vida_util",
+			"grupo": "tecnico",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 a) num. 5",
+			"titulo": {
+				"es": "Soporte de la vida útil",
+				"en": "Shelf-life / service-life justification"
+			},
+			"que_es": {
+				"es": "Estudios de estabilidad (por esterilidad, envejecimiento natural o acelerado, o almacenamiento) con resumen del método, procedimiento, verificación, validación y conclusión.",
+				"en": "Stability studies (sterility, real-time or accelerated aging, or storage) with a summary of the method, procedure, verification, validation and conclusion."
+			},
+			"errores": {
+				"es": [
+					"Declarar una vida útil distinta a la de las etiquetas.",
+					"Entregar solo un resumen cuando el INVIMA pide el desarrollo del estudio (pasa con productos estériles).",
+					"No distinguir referencias estériles y no estériles: a las no estériles se les pone \"no aplica\"."
+				],
+				"en": [
+					"Declaring a shelf life different from the one on the labels.",
+					"Submitting only a summary when INVIMA asks for the full study (common with sterile products).",
+					"Not separating sterile and non-sterile references: non-sterile ones get \"not applicable\"."
+				]
+			},
+			"aplica": {
+				"caracteristica": "vida_util",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "lista",
+					"es": "Para equipos biomédicos basta una declaración del fabricante que certifique la vida útil.",
+					"en": "For biomedical equipment, a manufacturer’s statement certifying the service life is enough."
+				},
+				{
+					"fuente": "instructivo",
+					"es": "Si el producto no declara vida útil, se aporta una carta aclaratoria del fabricante.",
+					"en": "If the product declares no shelf life, a clarifying letter from the manufacturer is submitted."
+				}
+			]
+		},
+		{
+			"id": "seguridad_electrica",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 d)",
+			"titulo": {
+				"es": "Cumplimiento de normas del equipo (seguridad eléctrica)",
+				"en": "Equipment standards compliance (electrical safety)"
+			},
+			"que_es": {
+				"es": "Para equipos biomédicos, la prueba de que el diseño cumple las normas técnicas aplicables, por ejemplo informes IEC 60601-1 y compatibilidad electromagnética IEC 60601-1-2.",
+				"en": "For biomedical equipment, proof that the design meets applicable standards, e.g. IEC 60601-1 and electromagnetic compatibility IEC 60601-1-2 reports."
+			},
+			"errores": {
+				"es": [
+					"Informes de un modelo diferente o de una edición vieja de la norma."
+				],
+				"en": [
+					"Reports for a different model or an old edition of the standard."
+				]
+			},
+			"aplica": {
+				"caracteristica": "electrico",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "declaracion_manuales",
+			"grupo": "tecnico",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18; Instructivo INVIMA (equipos biomédicos)",
+			"titulo": {
+				"es": "Declaración del importador sobre manuales en castellano",
+				"en": "Importer’s statement on manuals in Spanish"
+			},
+			"que_es": {
+				"es": "Carta del importador que afirma que tiene los manuales de operación y mantenimiento en castellano y que los entrega al usuario.",
+				"en": "Letter from the importer stating it holds operation and maintenance manuals in Spanish and gives them to the user."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"caracteristica": "electrico",
+				"clase": [
+					"I",
+					"IIa"
+				],
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "informacion_cientifica",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 j)",
+			"titulo": {
+				"es": "Información científica que respalda la seguridad",
+				"en": "Scientific information supporting safety"
+			},
+			"que_es": {
+				"es": "Resumen de la evaluación biológica (ISO 10993: citotoxicidad, sensibilización, irritación, etc., según el contacto con el paciente). Para dispositivos activos, pruebas eléctricas y de compatibilidad electromagnética (IEC).",
+				"en": "Summary of the biological evaluation (ISO 10993: cytotoxicity, sensitization, irritation, etc., depending on patient contact). For active devices, electrical and EMC tests (IEC)."
+			},
+			"errores": {
+				"es": [
+					"Artículos sobre productos distintos sin explicar la equivalencia.",
+					"En otro idioma sin traducción oficial (art. 49)."
+				],
+				"en": [
+					"Articles about different products without explaining equivalence.",
+					"Not in Spanish without an official translation (art. 49)."
+				]
+			},
+			"aplica": {
+				"clase": [
+					"IIa",
+					"IIb",
+					"III"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "lista",
+					"es": "Para tecnologías suficientemente demostradas, sirve literatura indexada o publicada en revistas reconocidas sobre la evaluación biológica del material.",
+					"en": "For well-established technologies, indexed literature or articles in recognized journals on the material’s biological evaluation is accepted."
+				}
+			]
+		},
+		{
+			"id": "analisis_riesgos",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 j)",
+			"titulo": {
+				"es": "Análisis de riesgos",
+				"en": "Risk analysis"
+			},
+			"que_es": {
+				"es": "Emitido por el fabricante: riesgos de diseño y fabricación, causas, severidad, ocurrencia, detectabilidad y medidas de control (por ejemplo, ISO 14971).",
+				"en": "Issued by the manufacturer: design and manufacturing risks, causes, severity, occurrence, detectability and control measures (e.g. ISO 14971)."
+			},
+			"errores": {
+				"es": [
+					"Entregar solo el procedimiento de gestión de riesgos y no el análisis del producto."
+				],
+				"en": [
+					"Submitting only the risk management procedure instead of the product's analysis."
+				]
+			},
+			"aplica": {
+				"clase": [
+					"IIa",
+					"IIb",
+					"III"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "lista_normas",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 j); Instructivo INVIMA (todas las clases)",
+			"titulo": {
+				"es": "Lista de normas aplicadas",
+				"en": "List of applied standards"
+			},
+			"que_es": {
+				"es": "Las normas específicas que el producto cumple, total o parcialmente.",
+				"en": "The specific standards the product meets, fully or partially."
+			},
+			"errores": {
+				"es": [
+					"Normas sin su edición o año."
+				],
+				"en": [
+					"Standards listed without their edition or year."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "requisitos_esenciales",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": false,
+			"fuente": "Dec. 4725, arts. 4 y 18 j)",
+			"titulo": {
+				"es": "Soluciones para los requisitos esenciales (si aplica)",
+				"en": "Essential requirements checklist (if applicable)"
+			},
+			"que_es": {
+				"es": "Descripción de cómo el producto cumple cada requisito esencial de seguridad y funcionamiento.",
+				"en": "Description of how the product meets each essential safety and performance requirement."
+			},
+			"errores": {
+				"es": [
+					"Lista sin la evidencia de cada requisito."
+				],
+				"en": [
+					"Checklist without the evidence for each requirement."
+				]
+			},
+			"aplica": {
+				"clase": [
+					"IIa",
+					"IIb",
+					"III"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "lista",
+					"es": "Las listas de chequeo e instructivo del INVIMA no lo piden como documento aparte: en la práctica lo cubren la declaración de conformidad, la lista de normas y el análisis de riesgos.",
+					"en": "INVIMA’s checklists and instructions don’t ask for it as a separate document: in practice it is covered by the declaration of conformity, the list of standards and the risk analysis."
+				}
+			]
+		},
+		{
+			"id": "estudios_clinicos",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 18 k) y par. 3",
+			"titulo": {
+				"es": "Estudios clínicos",
+				"en": "Clinical studies"
+			},
+			"que_es": {
+				"es": "Estudios clínicos sobre el uso que demuestren seguridad y efectividad. Para la clase IIb, el CVL de un país de referencia con no más de un año puede reemplazarlos (par. 3); para la clase III no.",
+				"en": "Clinical studies on use demonstrating safety and effectiveness. For class IIb, a free-sale certificate from a reference country, no more than one year old, can replace them (par. 3); not for class III."
+			},
+			"errores": {
+				"es": [
+					"Estudios de un producto distinto sin justificar la equivalencia.",
+					"Publicaciones de más de 10 años o en revistas no indexadas."
+				],
+				"en": [
+					"Studies of a different product without justifying equivalence.",
+					"Publications older than 10 years or in non-indexed journals."
+				]
+			},
+			"aplica": {
+				"clase": [
+					"IIb",
+					"III"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "lista",
+					"es": "Se aceptan estudios clínicos publicados de tecnologías similares o equivalentes (misma composición, mecanismo de acción e indicaciones).",
+					"en": "Published clinical studies on similar or equivalent technologies (same composition, mechanism of action and indications) are accepted."
+				}
+			]
+		},
+		{
+			"id": "tarjeta_implante",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"imagen": true,
+			"fuente": "Dec. 4725, art. 40",
+			"titulo": {
+				"es": "Arte de la tarjeta de implante",
+				"en": "Implant card artwork"
+			},
+			"que_es": {
+				"es": "Arte de la tarjeta con nombre y modelo, lote o serie, dirección del fabricante, institución y fecha del implante e identificación del paciente.",
+				"en": "Card artwork with name and model, lot or serial number, manufacturer’s address, institution and date of implantation, and patient ID."
+			},
+			"errores": {
+				"es": [
+					"Falta el espacio para los datos del paciente o de la institución."
+				],
+				"en": [
+					"No space for the patient’s or institution’s details."
+				]
+			},
+			"aplica": {
+				"caracteristica": "implantable",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "certificado_estandares",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 24 a) y par. 1",
+			"titulo": {
+				"es": "Certificado de cumplimiento de estándares de calidad del equipo",
+				"en": "Certificate of compliance with international quality standards"
+			},
+			"que_es": {
+				"es": "Para equipos de tecnología controlada: certificado de cumplimiento de estándares internacionales (marca y modelo). Si es importado, puede reemplazarse por el certificado del sistema de calidad del fabricante con declaración de conformidad del modelo y CVL.",
+				"en": "For controlled-technology equipment: certificate of compliance with international standards (make and model). If imported, it can be replaced by the manufacturer's quality system certificate plus a declaration of conformity for the model and a free-sale certificate."
+			},
+			"errores": {
+				"es": [
+					"Que no nombre la marca y el modelo exactos."
+				],
+				"en": [
+					"Doesn't name the exact make and model."
+				]
+			},
+			"aplica": {
+				"caracteristica": "tecnologia_controlada",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "ips_instalacion",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 24 b)",
+			"titulo": {
+				"es": "IPS donde se instalará el equipo",
+				"en": "Healthcare facility where the equipment will be installed"
+			},
+			"que_es": {
+				"es": "Nombre y ubicación de la IPS donde se instalará el equipo, o el compromiso de informarlo si aún no se ha vendido.",
+				"en": "Name and location of the healthcare facility where it will be installed, or a commitment to report it if not yet sold."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"caracteristica": "tecnologia_controlada",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "declaracion_equipo",
+			"grupo": "tecnico",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 24 c)",
+			"titulo": {
+				"es": "Declaración del fabricante o representante sobre el equipo",
+				"en": "Manufacturer's or representative's declaration on the equipment"
+			},
+			"que_es": {
+				"es": "Que el equipo no está en experimentación; sus indicaciones; suministro de repuestos y mantenimiento por al menos 5 años; capacitación; y manuales en el idioma de origen y en castellano.",
+				"en": "That the equipment is not experimental; its indications; spare parts and maintenance for at least 5 years; training; and manuals in the original language and in Spanish."
+			},
+			"errores": {
+				"es": [
+					"Omitir alguno de los cinco puntos."
+				],
+				"en": [
+					"Leaving out any of the five points."
+				]
+			},
+			"aplica": {
+				"caracteristica": "tecnologia_controlada",
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			}
+		},
+		{
+			"id": "etiquetas_dm",
+			"grupo": "etiquetado",
+			"base": "norma",
+			"obligatorio": true,
+			"imagen": true,
+			"fuente": "Dec. 4725, arts. 18 g), 54 y 55",
+			"titulo": {
+				"es": "Artes finales de etiquetas e insertos",
+				"en": "Final label and insert artwork"
+			},
+			"que_es": {
+				"es": "Etiquetas originales del fabricante (nombre del producto o referencia, nombre y domicilio del fabricante, símbolos internacionales) e inserto en castellano.",
+				"en": "Original manufacturer labels (product name or reference, manufacturer’s name and address, international symbols) and the insert in Spanish."
+			},
+			"errores": {
+				"es": [
+					"Fotos borrosas en lugar de artes finales.",
+					"Modelos, fabricante o dirección distintos a los de los otros documentos.",
+					"Faltan símbolos internacionales (estéril, un solo uso, lote, vencimiento).",
+					"Campos con \"XXXX\" o vacíos (referencia, cantidad, material) en las etiquetas de fábrica.",
+					"Fotografías en lugar del arte original o el brochure oficial."
+				],
+				"en": [
+					"Blurry photos instead of final artwork.",
+					"Models, manufacturer or address different from the other documents.",
+					"Missing international symbols (sterile, single use, lot, expiry).",
+					"Fields with \"XXXX\" or left blank (reference, quantity, material) on factory labels.",
+					"Photos instead of the original artwork or official brochure."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "formulario_mod",
+					"es": "Se presenta la copia del arte con la que se comercializará; no hace falta enviar la etiqueta física.",
+					"en": "Submit a copy of the artwork used for marketing; the physical label is not needed."
+				}
+			]
+		},
+		{
+			"id": "etiqueta_importador",
+			"grupo": "etiquetado",
+			"base": "norma",
+			"obligatorio": true,
+			"imagen": true,
+			"fuente": "Dec. 4725, art. 57",
+			"titulo": {
+				"es": "Etiqueta o sticker adicional en castellano",
+				"en": "Additional label or sticker in Spanish"
+			},
+			"que_es": {
+				"es": "Rótulo en castellano con nombre del producto, modelo o referencia, nombre y dirección del importador y número de registro sanitario (o \"Permiso de Comercialización No.\" para equipos IIb y III).",
+				"en": "Spanish label with product name, model or reference, importer’s name and address and registration number (or \"Marketing Permit No.\" for class IIb and III equipment)."
+			},
+			"errores": {
+				"es": [
+					"Sticker que tapa información de la etiqueta original.",
+					"Falta el espacio para el número de registro sanitario."
+				],
+				"en": [
+					"Sticker covering information on the original label.",
+					"No space for the sanitary registration number."
+				]
+			},
+			"aplica": {
+				"origen": [
+					"importado"
+				],
+				"tramite": [
+					"nuevo",
+					"renovacion"
+				]
+			},
+			"alternativas": [
+				{
+					"fuente": "practica",
+					"es": "Un solo sticker con \"MODELO: XXXX\" sirve para varios modelos; no hace falta uno por modelo. Normalmente lo prepara el importador, no el fabricante.",
+					"en": "A single sticker with \"MODEL: XXXX\" works for several models; one per model isn’t needed. The importer usually prepares it, not the manufacturer."
+				}
+			]
+		},
+		{
+			"id": "mod_soporte",
+			"grupo": "modificacion",
+			"base": "norma",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 30 (sust. Dec. 582/2017)",
+			"titulo": {
+				"es": "Descripción del cambio y su justificación",
+				"en": "Description and justification of the change"
+			},
+			"que_es": {
+				"es": "Carta que explica qué cambia y demuestra que el cambio no afecta la seguridad ni la efectividad. En el formulario, cada cambio va con \"Actualmente figura en el registro\" y \"Como debe figurar en la resolución\".",
+				"en": "Letter explaining what changes and showing that the change doesn’t affect safety or effectiveness. In the form, each change goes with \"Currently in the registration\" and \"How it must appear in the resolution\"."
+			},
+			"errores": {
+				"es": [
+					"Pedir como modificación un cambio de diseño, materiales, fuente de energía o proceso de fabricación: eso exige un registro nuevo."
+				],
+				"en": [
+					"Requesting as a change something that alters design, materials, energy source or manufacturing process: that requires a new registration."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				]
+			}
+		},
+		{
+			"id": "mod_importador_autorizacion",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 29 d) y 30",
+			"titulo": {
+				"es": "Autorización del titular para el nuevo importador",
+				"en": "Holder’s authorization for the new importer"
+			},
+			"que_es": {
+				"es": "Carta del titular del registro que autoriza incluir al nuevo importador (y acondicionador), con su nombre, domicilio y roles.",
+				"en": "Letter from the registration holder authorizing the new importer (and conditioner), with its name, address and roles."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"importador"
+				]
+			}
+		},
+		{
+			"id": "mod_importador_ccaa",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 10 y 30",
+			"titulo": {
+				"es": "CCAA del nuevo importador",
+				"en": "New importer’s CCAA"
+			},
+			"que_es": {
+				"es": "Certificado vigente del nuevo importador. Si importa para uso propio (por ejemplo, una IPS), se acepta una carta de uso propio con su certificado de habilitación.",
+				"en": "Current certificate of the new importer. If it imports for its own use (e.g. a healthcare provider), a letter of own use with its operating license is accepted."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"importador"
+				]
+			}
+		},
+		{
+			"id": "mod_importador_sticker",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 57",
+			"titulo": {
+				"es": "Sticker con los datos del nuevo importador",
+				"en": "Sticker with the new importer’s details"
+			},
+			"que_es": {
+				"es": "Sticker con el nuevo importador y su domicilio, nombre del producto, modelo o referencias y número de registro. No puede tapar información del fabricante.",
+				"en": "Sticker with the new importer and address, product name, model or references and registration number. It must not cover manufacturer information."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"importador"
+				]
+			}
+		},
+		{
+			"id": "mod_cesion",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 30",
+			"titulo": {
+				"es": "Documento de cesión del registro",
+				"en": "Registration assignment document"
+			},
+			"que_es": {
+				"es": "Firmado por los representantes legales de quien cede y quien recibe (en un documento conjunto o en dos separados), identificando número de registro, expediente, producto y marca.",
+				"en": "Signed by the legal representatives of the assignor and the assignee (jointly or in two separate documents), identifying registration number, file number, product and brand."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"titular"
+				]
+			}
+		},
+		{
+			"id": "mod_titular_autorizacion",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 29 d) y 30",
+			"titulo": {
+				"es": "Autorización del fabricante al nuevo titular",
+				"en": "Manufacturer’s authorization for the new holder"
+			},
+			"que_es": {
+				"es": "Documento del fabricante o su autorizado que establece la relación entre el nuevo titular y el fabricante.",
+				"en": "Document from the manufacturer or its agent establishing the relationship between the new holder and the manufacturer."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"titular"
+				]
+			}
+		},
+		{
+			"id": "mod_fabricante_calidad",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 b) y 30",
+			"titulo": {
+				"es": "Certificado de calidad del nuevo fabricante",
+				"en": "Quality certificate of the new manufacturer"
+			},
+			"que_es": {
+				"es": "Por ejemplo ISO 13485 o ISO 9001, expedido por un organismo competente (no por el mismo fabricante).",
+				"en": "For example ISO 13485 or ISO 9001, issued by a competent body (not by the manufacturer itself)."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"fabricante"
+				]
+			}
+		},
+		{
+			"id": "mod_fabricante_carta",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 30",
+			"titulo": {
+				"es": "Certificación del fabricante: el producto no cambia",
+				"en": "Manufacturer’s certification that the product is unchanged"
+			},
+			"que_es": {
+				"es": "Carta firmada por el fabricante con el nombre del producto, que diga que mantiene sus características tal como están autorizadas.",
+				"en": "Letter signed by the manufacturer naming the product and stating it keeps its characteristics as authorized."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"fabricante"
+				]
+			}
+		},
+		{
+			"id": "mod_fabricante_cvl",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 29 b), 30 y 44",
+			"titulo": {
+				"es": "CVL con el nuevo fabricante (prueba también su existencia)",
+				"en": "Free-sale certificate with the new manufacturer (also proves its existence)"
+			},
+			"que_es": {
+				"es": "CVL que nombre al fabricante nuevo y el producto con sus referencias autorizadas, apostillado y con traducción oficial. También sirve como prueba de existencia legal del nuevo fabricante.",
+				"en": "Certificate naming the new manufacturer and the product with its authorized references, apostilled and with an official translation. It also serves as proof of the new manufacturer’s legal existence."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"fabricante"
+				]
+			}
+		},
+		{
+			"id": "mod_fabricante_relacion",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, art. 30",
+			"titulo": {
+				"es": "Relación entre el fabricante actual y el nuevo",
+				"en": "Relationship between the current and the new manufacturer"
+			},
+			"que_es": {
+				"es": "Cualquiera de estos: contrato de maquila firmado por ambos, certificado de la casa matriz de que son filiales, o un CVL que muestre el fabricante legal y la planta nueva.",
+				"en": "Any of these: a contract-manufacturing agreement signed by both, a parent-company certificate that they are affiliates, or a free-sale certificate showing the legal manufacturer and the new plant."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"fabricante"
+				]
+			}
+		},
+		{
+			"id": "mod_fabricante_etiquetas",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 g) y 30",
+			"titulo": {
+				"es": "Etiquetas del nuevo fabricante",
+				"en": "Labels from the new manufacturer"
+			},
+			"que_es": {
+				"es": "Tal como vienen del país de origen, con nombre y domicilio del fabricante y el producto con sus referencias autorizadas.",
+				"en": "As they come from the country of origin, with the manufacturer’s name and address and the product with its authorized references."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"fabricante"
+				]
+			}
+		},
+		{
+			"id": "mod_referencias_justificacion",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 28 y 30",
+			"titulo": {
+				"es": "Justificación de la adición de referencias",
+				"en": "Justification for adding references"
+			},
+			"que_es": {
+				"es": "Carta con las diferencias entre las referencias registradas y las nuevas, que mantienen la misma indicación de uso y principio de funcionamiento.",
+				"en": "Letter with the differences between the registered and the new references, which keep the same intended use and principle of operation."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"modelos"
+				]
+			}
+		},
+		{
+			"id": "mod_referencias_cvl",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 29 b), 30 y 44",
+			"titulo": {
+				"es": "CVL y declaración de conformidad con las nuevas referencias",
+				"en": "Free-sale certificate and declaration of conformity with the new references"
+			},
+			"que_es": {
+				"es": "CVL que incluya las referencias nuevas (para importados). Si solo menciona familias, la declaración de conformidad del fabricante aclara qué referencias hay en cada una.",
+				"en": "Certificate including the new references (for imports). If it only names families, the manufacturer’s declaration of conformity clarifies which references each one contains."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"modelos"
+				]
+			}
+		},
+		{
+			"id": "mod_referencias_tecnico",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 d) y 30",
+			"titulo": {
+				"es": "Catálogo y certificado de análisis de las nuevas referencias",
+				"en": "Catalogue and certificate of analysis for the new references"
+			},
+			"que_es": {
+				"es": "Catálogo con las referencias nuevas y el certificado de análisis o el resumen de verificación y validación correspondiente.",
+				"en": "Catalogue with the new references and the corresponding certificate of analysis or verification and validation summary."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"modelos"
+				]
+			}
+		},
+		{
+			"id": "mod_referencias_etiquetas",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 g) y 30",
+			"titulo": {
+				"es": "Etiquetas e inserto de las nuevas referencias",
+				"en": "Labels and insert for the new references"
+			},
+			"que_es": {
+				"es": "Etiquetas del fabricante con el nombre del producto, las referencias nuevas y el fabricante aprobado.",
+				"en": "Manufacturer labels with the product name, the new references and the approved manufacturer."
+			},
+			"errores": {
+				"es": [],
+				"en": []
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"modelos"
+				]
+			}
+		},
+		{
+			"id": "mod_etiquetas",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"imagen": true,
+			"fuente": "Dec. 4725, arts. 18 g) y 30",
+			"titulo": {
+				"es": "Nuevas artes de etiquetas o inserto",
+				"en": "New label or insert artwork"
+			},
+			"que_es": {
+				"es": "Las artes nuevas y, de preferencia, un comparativo antes/después que señale los cambios.",
+				"en": "The new artwork and, ideally, a before/after comparison highlighting the changes."
+			},
+			"errores": {
+				"es": [
+					"No señalar qué cambió."
+				],
+				"en": [
+					"Not highlighting what changed."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"etiquetas"
+				]
+			}
+		},
+		{
+			"id": "mod_vida_util",
+			"grupo": "modificacion",
+			"base": "practica",
+			"obligatorio": true,
+			"fuente": "Dec. 4725, arts. 18 a) num. 5 y 30",
+			"titulo": {
+				"es": "Estudio que soporta la nueva vida útil",
+				"en": "Study supporting the new shelf life"
+			},
+			"que_es": {
+				"es": "Estudio de estabilidad o envejecimiento que respalda la nueva vida útil, y las etiquetas actualizadas.",
+				"en": "Stability or aging study supporting the new shelf life, and the updated labels."
+			},
+			"errores": {
+				"es": [
+					"Estudio acelerado sin el protocolo ni la justificación de la extrapolación."
+				],
+				"en": [
+					"Accelerated study without the protocol or extrapolation rationale."
+				]
+			},
+			"aplica": {
+				"tramite": [
+					"modificacion"
+				],
+				"modificacion": [
+					"vida_util"
+				]
+			}
+		}
+	],
+	"etiquetas_fuente": {
+		"instructivo": {
+			"es": "Instructivo INVIMA 2025",
+			"en": "INVIMA 2025 instructions"
+		},
+		"lista": {
+			"es": "Lista de chequeo INVIMA",
+			"en": "INVIMA checklist"
+		},
+		"formulario_mod": {
+			"es": "Formulario de modificaciones INVIMA",
+			"en": "INVIMA change form"
+		},
+		"circular": {
+			"es": "Circular INVIMA 5000-0001-22",
+			"en": "INVIMA Circular 5000-0001-22"
+		},
+		"practica": {
+			"es": "Expedientes aprobados",
+			"en": "Approved dossiers"
+		}
+	}
+}

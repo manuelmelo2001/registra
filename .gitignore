@@ -1,0 +1,8 @@
+node_modules
+.svelte-kit
+build
+.env
+.env.*
+
+# Notas privadas de validación (no publicar)
+docs/REVISION-REQUISITOS.md
